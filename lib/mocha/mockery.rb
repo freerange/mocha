@@ -83,6 +83,16 @@ module Mocha
       add_mock(Mock.new(self, @assertion_counter, ImpersonatingName.new(object), ObjectReceiver.new(object)))
     end
 
+    def mock_impersonating_shareable(object, instantiate: true)
+      return shareable_mocks[object] unless instantiate
+
+      shareable_mocks[object] ||= mock_impersonating(object)
+    end
+
+    def reset_mock_impersonating_shareable(object)
+      shareable_mocks.delete(object)
+    end
+
     def mock_impersonating_any_instance_of(klass)
       add_mock(Mock.new(self, @assertion_counter, ImpersonatingAnyInstanceName.new(klass), AnyInstanceReceiver.new(klass)))
     end
@@ -173,6 +183,10 @@ module Mocha
       expectations.select(&:verified?)
     end
 
+    def shareable_mocks
+      @shareable_mocks ||= {}.compare_by_identity
+    end
+
     def add_mock(mock)
       mocks << mock
       mock
@@ -187,6 +201,7 @@ module Mocha
       @stubba = nil
       @mocks = nil
       @state_machines = nil
+      @shareable_mocks = nil
     end
   end
 end

@@ -11,14 +11,9 @@ module Mocha
   # Both {#expects} and {#stubs} return an {Expectation} which can be further modified by methods on {Expectation}.
   module ObjectMethods
     # @private
-    SHAREABLE_MOCKS = {}.compare_by_identity
-
-    # @private
     def mocha(instantiate: true)
-      if mocha_shareable? && instantiate
-        SHAREABLE_MOCKS[self] ||= Mocha::Mockery.instance.mock_impersonating(self)
-      elsif mocha_shareable?
-        SHAREABLE_MOCKS[self]
+      if mocha_shareable?
+        Mocha::Mockery.instance.mock_impersonating_shareable(self, instantiate: instantiate)
       elsif instantiate
         @mocha ||= Mocha::Mockery.instance.mock_impersonating(self)
       else
@@ -29,14 +24,13 @@ module Mocha
     # @private
     def reset_mocha
       if mocha_shareable?
-        SHAREABLE_MOCKS.delete(self)
+        Mocha::Mockery.instance.reset_mock_impersonating_shareable(self)
       else
         @mocha = nil
       end
     end
 
     # @private
-    # Classes and modules can still have instance variables when shareable.
     def mocha_shareable?
       !(Module === self) && defined?(Ractor) && Ractor.shareable?(self)
     end
