@@ -50,6 +50,9 @@ class MockTest < Mocha::TestCase
   MACOS_EXCLUDED_METHODS =
     MACOS && MACOS_VERSION >= MACOS_MOJAVE_VERSION ? [:syscall] : []
 
+  JRUBY_EXCLUDED_METHODS =
+    RUBY_PLATFORM == 'java' ? [:syscall, :fork] : []
+
   EXCLUDED_METHODS = [
     :object_id,
     :method_missing,
@@ -57,8 +60,9 @@ class MockTest < Mocha::TestCase
     :initialize,
     :String,
     :singleton_method_added,
-    *MACOS_EXCLUDED_METHODS
-  ].freeze
+    *MACOS_EXCLUDED_METHODS,
+    *JRUBY_EXCLUDED_METHODS
+  ].uniq.freeze
 
   OBJECT_METHODS = STANDARD_OBJECT_PUBLIC_INSTANCE_METHODS.reject do |m|
     (m =~ /^__.*__$/) || EXCLUDED_METHODS.include?(m)
