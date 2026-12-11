@@ -229,7 +229,7 @@ module Mocha
       @options[:display_matching_invocations_on_failure]
     end
 
-    # Perform strict keyword argument comparison. Only supported in Ruby >= v2.7.
+    # Perform strict keyword argument comparison.
     #
     # When this option is set to +false+ a positional +Hash+ and a set of keyword arguments are treated the same during comparison, which can lead to misleading passing tests in Ruby >= v3.0 (see examples below). However, a deprecation warning will be displayed if a positional +Hash+ matches a set of keyword arguments or vice versa.
     #
@@ -271,8 +271,6 @@ module Mocha
     #   example.foo('a', { bar: 'b' })
     #   # This now fails as expected
     def strict_keyword_argument_matching=(value)
-      raise 'Strict keyword argument matching requires Ruby 2.7 and above.' unless Mocha::RUBY_V27_PLUS
-
       @options[:strict_keyword_argument_matching] = value
     end
 

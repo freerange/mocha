@@ -3,7 +3,6 @@
 require File.expand_path('../acceptance_test_helper', __FILE__)
 
 require 'execution_point'
-require 'mocha/ruby_version'
 require 'mocha/configuration'
 
 class LooseKeywordArgumentMatchingTest < Mocha::TestCase
@@ -11,7 +10,7 @@ class LooseKeywordArgumentMatchingTest < Mocha::TestCase
 
   def setup
     setup_acceptance_test
-    Mocha.configure { |c| c.strict_keyword_argument_matching = false } if Mocha::RUBY_V27_PLUS
+    Mocha.configure { |c| c.strict_keyword_argument_matching = false }
   end
 
   def teardown
@@ -26,8 +25,6 @@ class LooseKeywordArgumentMatchingTest < Mocha::TestCase
       mock.method({ key: 42 })
     end
     assert_passed(test_result)
-    return unless Mocha::RUBY_V27_PLUS
-
     assert_deprecation_warning_location(execution_point)
     assert_deprecation_warning(
       'expected keyword arguments (key: 42), but received positional hash ({key: 42})'
@@ -43,8 +40,6 @@ class LooseKeywordArgumentMatchingTest < Mocha::TestCase
       mock.method({ key: 42 })
     end
     assert_passed(test_result)
-    return unless Mocha::RUBY_V27_PLUS
-
     assert_deprecation_warning_location(execution_point)
     assert_deprecation_warning(
       'expected keyword arguments (key: 42), but received positional hash ({key: 42})'
@@ -58,8 +53,6 @@ class LooseKeywordArgumentMatchingTest < Mocha::TestCase
       mock.method(1, key: 42)
     end
     assert_passed(test_result)
-    return unless Mocha::RUBY_V27_PLUS
-
     assert_no_deprecation_warning
   end
 
@@ -71,8 +64,6 @@ class LooseKeywordArgumentMatchingTest < Mocha::TestCase
       mock.method(1, { key: 42 })
     end
     assert_passed(test_result)
-    return unless Mocha::RUBY_V27_PLUS
-
     assert_deprecation_warning_location(execution_point)
     assert_deprecation_warning(
       'expected keyword arguments (key: 42), but received positional hash ({key: 42})'

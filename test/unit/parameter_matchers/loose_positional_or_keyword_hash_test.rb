@@ -6,7 +6,6 @@ require 'mocha/parameter_matchers/positional_or_keyword_hash'
 require 'mocha/parameter_matchers/instance_methods'
 require 'mocha/inspect'
 require 'mocha/expectation'
-require 'mocha/ruby_version'
 require 'mocha/configuration'
 require 'fake_logger'
 
@@ -15,8 +14,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
   include FakeLogger::TestHelper
 
   def setup
-    return unless Mocha::RUBY_V27_PLUS
-
     @original = Mocha.configuration.strict_keyword_argument_matching?
     Mocha.configure { |c| c.strict_keyword_argument_matching = false }
 
@@ -24,8 +21,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
   end
 
   def teardown
-    return unless Mocha::RUBY_V27_PLUS
-
     FakeLogger::TestHelper.teardown
 
     Mocha.configure { |c| c.strict_keyword_argument_matching = @original }
@@ -36,8 +31,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
     last_matcher = false
     matcher = build_matcher(Hash.ruby2_keywords_hash({ key_1: 1, key_2: 2 }), expectation, last_matcher)
     assert matcher.matches?([{ key_1: 1, key_2: 2 }])
-    return unless Mocha::RUBY_V27_PLUS
-
     message = logger.deprecation_warnings.last
     location = expectation.definition_location
     assert_includes message, "Expectation defined at #{location} expected keyword arguments (key_1: 1, key_2: 2)"
@@ -51,8 +44,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
     last_matcher = true
     matcher = build_matcher(Hash.ruby2_keywords_hash({ key_1: 1, key_2: 2 }), expectation, last_matcher)
     assert matcher.matches?([{ key_1: 1, key_2: 2 }])
-    return unless Mocha::RUBY_V27_PLUS
-
     message = logger.deprecation_warnings.last
     location = expectation.definition_location
     assert_includes message, "Expectation defined at #{location} expected keyword arguments (key_1: 1, key_2: 2)"
@@ -66,8 +57,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
     last_matcher = false
     matcher = build_matcher({ key_1: 1, key_2: 2 }, expectation, last_matcher)
     assert matcher.matches?([Hash.ruby2_keywords_hash({ key_1: 1, key_2: 2 })])
-    return unless Mocha::RUBY_V27_PLUS
-
     message = logger.deprecation_warnings.last
     location = expectation.definition_location
     assert_includes message, "Expectation defined at #{location} expected positional hash ({key_1: 1, key_2: 2})"
@@ -81,8 +70,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
     last_matcher = true
     matcher = build_matcher({ key_1: 1, key_2: 2 }, expectation, last_matcher)
     assert matcher.matches?([Hash.ruby2_keywords_hash({ key_1: 1, key_2: 2 })])
-    return unless Mocha::RUBY_V27_PLUS
-
     assert_nil logger.deprecation_warnings.last
   end
 
@@ -90,8 +77,6 @@ class LoosePositionalOrKeywordHashTest < Mocha::TestCase
     expectation = nil
     matcher = build_matcher({ key_1: 1, key_2: 2 }, expectation)
     matcher.matches?([Hash.ruby2_keywords_hash({ key_1: 1, key_2: 2 })])
-    return unless Mocha::RUBY_V27_PLUS
-
     message = logger.deprecation_warnings.last
     assert_includes message, 'Expectation expected positional hash ({key_1: 1, key_2: 2})'
     assert_includes message, 'but received keyword arguments (key_1: 1, key_2: 2)'

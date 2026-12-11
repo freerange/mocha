@@ -2,7 +2,6 @@
 
 require 'mocha/configuration'
 require 'mocha/deprecation'
-require 'mocha/ruby_version'
 require 'mocha/parameter_matchers/base_methods'
 require 'mocha/parameter_matchers/has_entries'
 
@@ -48,7 +47,7 @@ module Mocha
         elsif Mocha.configuration.strict_keyword_argument_matching?
           false
         else
-          deprecation_warning(actual_value, @expected_value) if Mocha::RUBY_V27_PLUS
+          deprecation_warning(actual_value, @expected_value)
           true
         end
       end

@@ -11,7 +11,7 @@ Gem::Specification.new do |s|
   s.name = 'mocha'
   s.version = Mocha::VERSION
   s.licenses = ['MIT', 'BSD-2-Clause']
-  s.required_ruby_version = '>= 2.2'
+  s.required_ruby_version = '>= 2.7'
 
   s.authors = ['James Mead']
   s.description = DESCRIPTION
@@ -35,6 +35,4 @@ Gem::Specification.new do |s|
     'source_code_uri' => 'https://github.com/freerange/mocha',
     'rubygems_mfa_required' => 'true'
   }
-
-  s.add_dependency 'ruby2_keywords', '>= 0.0.5'
 end
