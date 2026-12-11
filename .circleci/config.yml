@@ -31,11 +31,7 @@ jobs:
       - run: gem --version
       - run: bundle --version
       - run: bundle install --gemfile=<< parameters.gemfile >>
-      - unless:
-          condition:
-            equal: ["ruby:2.2", << parameters.docker-image >>]
-          steps:
-            - run: echo 'export RUBYOPT="--enable-frozen-string-literal"' >> "$BASH_ENV"
+      - run: echo 'export RUBYOPT="--enable-frozen-string-literal"' >> "$BASH_ENV"
       - when:
           condition:
             equal: ["Gemfile", << parameters.gemfile >>]
@@ -88,11 +84,6 @@ workflows:
           matrix:
             parameters:
               docker-image:
-                - ruby:2.2
-                - ruby:2.3
-                - ruby:2.4
-                - ruby:2.5
-                - ruby:2.6
                 - ruby:2.7
                 - ruby:3.0
                 - ruby:3.1
