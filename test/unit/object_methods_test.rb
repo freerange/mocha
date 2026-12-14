@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
 require File.expand_path('../../test_helper', __FILE__)
-require 'mocha/ruby_version'
 require 'mocha/object_methods'
 require 'mocha/mockery'
 require 'mocha/mock'
@@ -47,7 +46,7 @@ class ObjectMethodsTest < Mocha::TestCase
     assert_nil @object.reset_mocha
   end
 
-  if Mocha::RUBY_V30_PLUS
+  if defined?(Ractor)
     def test_should_build_and_reset_mocha_for_frozen_shareable_object
       object = Ractor.make_shareable(Object.new.extend(Mocha::ObjectMethods))
       mocha = object.mocha
