@@ -46,6 +46,16 @@ class ObjectMethodsTest < Mocha::TestCase
     assert_nil @object.reset_mocha
   end
 
+  if defined?(Ractor)
+    def test_should_build_and_reset_mocha_for_frozen_shareable_object
+      object = Ractor.make_shareable(Object.new.extend(Mocha::ObjectMethods))
+      mocha = object.mocha
+      assert_same mocha, object.mocha(instantiate: false)
+      object.reset_mocha
+      assert_nil object.mocha(instantiate: false)
+    end
+  end
+
   def test_should_use_stubba_instance_method_for_object
     assert_equal Mocha::InstanceMethod, @object.stubba_method
   end

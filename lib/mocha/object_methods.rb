@@ -12,7 +12,9 @@ module Mocha
   module ObjectMethods
     # @private
     def mocha(instantiate: true)
-      if instantiate
+      if mocha_shareable?
+        Mocha::Mockery.instance.mock_impersonating_shareable(self, instantiate: instantiate)
+      elsif instantiate
         @mocha ||= Mocha::Mockery.instance.mock_impersonating(self)
       else
         defined?(@mocha) ? @mocha : nil
@@ -21,7 +23,16 @@ module Mocha
 
     # @private
     def reset_mocha
-      @mocha = nil
+      if mocha_shareable?
+        Mocha::Mockery.instance.reset_mock_impersonating_shareable(self)
+      else
+        @mocha = nil
+      end
+    end
+
+    # @private
+    def mocha_shareable?
+      !(Module === self) && defined?(Ractor) && Ractor.shareable?(self)
     end
 
     # @private
