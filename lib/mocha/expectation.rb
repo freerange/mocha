@@ -17,6 +17,9 @@ require 'mocha/backtrace_filter'
 
 module Mocha
   # Methods on expectations returned from {Mock#expects}, {Mock#stubs}, {ObjectMethods#expects} and {ObjectMethods#stubs}.
+  #
+  # When several invocation counts are specified on the same expectation, only the last one applies.
+  # For example, +at_least(2).at_most(4)+ allows zero to four invocations; use +times(2..4)+ to require two to four.
   class Expectation
     # Modifies expectation so that the number of invocations of the expected method must be within a specified range or exactly equal to a specified number.
     #
