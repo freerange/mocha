@@ -16,7 +16,7 @@ module Mocha
         if instantiate
           @mocha ||= Mocha::Mockery.instance.mock_impersonating_any_instance_of(@stubba_object)
         else
-          defined?(@mocha) ? @mocha : nil
+          @mocha
         end
       end
 
