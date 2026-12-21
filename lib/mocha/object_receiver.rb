@@ -10,7 +10,7 @@ module Mocha
       object = @object
       mocks = []
       while object
-        mocha = object.mocha(instantiate: false)
+        mocha = object.mocha
         mocks << mocha if mocha
         object = object.is_a?(Class) ? object.superclass : nil
       end

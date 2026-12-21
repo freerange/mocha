@@ -11,17 +11,12 @@ module Mocha
   # Both {#expects} and {#stubs} return an {Expectation} which can be further modified by methods on {Expectation}.
   module ObjectMethods
     # @private
-    def mocha(instantiate: true)
-      if instantiate
-        @mocha ||= Mocha::Mockery.instance.mock_impersonating(self)
-      else
-        @mocha
-      end
+    def mocha
+      Mocha::Mockery.instance.mock_impersonating(self)
     end
 
     # @private
     def reset_mocha
-      @mocha = nil
       Mocha::Mockery.instance.remove_mock_for(self)
     end
 
