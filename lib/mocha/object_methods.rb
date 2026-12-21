@@ -22,6 +22,7 @@ module Mocha
     # @private
     def reset_mocha
       @mocha = nil
+      Mocha::Mockery.instance.remove_mock_for(self)
     end
 
     # @private

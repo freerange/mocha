@@ -80,11 +80,15 @@ module Mocha
     end
 
     def mock_impersonating(object)
-      add_mock(Mock.new(self, @assertion_counter, ImpersonatingName.new(object), ObjectReceiver.new(object)))
+      add_mock(Mock.new(self, @assertion_counter, ImpersonatingName.new(object), ObjectReceiver.new(object)), key: object)
     end
 
     def mock_impersonating_any_instance_of(klass)
-      add_mock(Mock.new(self, @assertion_counter, ImpersonatingAnyInstanceName.new(klass), AnyInstanceReceiver.new(klass)))
+      add_mock(Mock.new(self, @assertion_counter, ImpersonatingAnyInstanceName.new(klass), AnyInstanceReceiver.new(klass)), key: klass)
+    end
+
+    def remove_mock_for(object)
+      objects_vs_mocks.delete(object)
     end
 
     def new_state_machine(name)
@@ -118,7 +122,7 @@ module Mocha
     end
 
     def mocks
-      @mocks ||= []
+      objects_vs_mocks.values
     end
 
     def state_machines
@@ -150,6 +154,10 @@ module Mocha
 
     private
 
+    def objects_vs_mocks
+      @objects_vs_mocks ||= {}.compare_by_identity
+    end
+
     def check(action, description, signature_proc, backtrace = nil)
       treatment = Mocha.configuration.send(action)
       return if (treatment == :allow) || (block_given? && !yield)
@@ -173,9 +181,8 @@ module Mocha
       expectations.select(&:verified?)
     end
 
-    def add_mock(mock)
-      mocks << mock
-      mock
+    def add_mock(mock, key: nil)
+      objects_vs_mocks[key || mock] ||= mock
     end
 
     def add_state_machine(state_machine)
@@ -185,7 +192,7 @@ module Mocha
 
     def reset
       @stubba = nil
-      @mocks = nil
+      @objects_vs_mocks = nil
       @state_machines = nil
     end
   end
