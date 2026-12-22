@@ -44,8 +44,7 @@ module Mocha
       stubbing_method_on_non_mock_object: :allow,
       stubbing_non_existent_method: :allow,
       stubbing_non_public_method: :allow,
-      display_matching_invocations_on_failure: false,
-      strict_keyword_argument_matching: true
+      display_matching_invocations_on_failure: false
     }.freeze
 
     attr_reader :options
@@ -227,56 +226,6 @@ module Mocha
     # @private
     def display_matching_invocations_on_failure?
       @options[:display_matching_invocations_on_failure]
-    end
-
-    # Perform strict keyword argument comparison. Only supported in Ruby >= v2.7.
-    #
-    # When this option is set to +false+ a positional +Hash+ and a set of keyword arguments are treated the same during comparison, which can lead to misleading passing tests in Ruby >= v3.0 (see examples below). However, a deprecation warning will be displayed if a positional +Hash+ matches a set of keyword arguments or vice versa.
-    #
-    # For more details on keyword arguments in Ruby v3, refer to {https://www.ruby-lang.org/en/news/2019/12/12/separation-of-positional-and-keyword-arguments-in-ruby-3-0 this article}.
-    #
-    # Note that +Hash+-related matchers such as {ParameterMatchers::Methods#has_value} or {ParameterMatchers::Methods#has_key} will still treat a positional +Hash+ and a set of keyword arguments the same, so misleading passing tests are still possible when they are used.
-    #
-    # This configuration option is +false+ by default in Ruby v2.7 to enable gradual adoption, but +true+ by default in Ruby >= v3.0.
-    #
-    # @param [Boolean] value +true+ to enable strict keyword argument matching.
-    #
-    # @example Loose keyword argument matching (default in Ruby v2.7)
-    #
-    #   Mocha.configure do |c|
-    #     c.strict_keyword_argument_matching = false
-    #   end
-    #
-    #   class Example
-    #     def foo(a, bar:); end
-    #   end
-    #
-    #   example = Example.new
-    #   example.expects(:foo).with('a', bar: 'b')
-    #   example.foo('a', { bar: 'b' })
-    #   # This passes the test, but would result in an ArgumentError in practice
-    #
-    # @example Strict keyword argument matching (default in Ruby >= v3.0)
-    #
-    #   Mocha.configure do |c|
-    #     c.strict_keyword_argument_matching = true
-    #   end
-    #
-    #   class Example
-    #     def foo(a, bar:); end
-    #   end
-    #
-    #   example = Example.new
-    #   example.expects(:foo).with('a', bar: 'b')
-    #   example.foo('a', { bar: 'b' })
-    #   # This now fails as expected
-    def strict_keyword_argument_matching=(value)
-      @options[:strict_keyword_argument_matching] = value
-    end
-
-    # @private
-    def strict_keyword_argument_matching?
-      @options[:strict_keyword_argument_matching]
     end
 
     class << self

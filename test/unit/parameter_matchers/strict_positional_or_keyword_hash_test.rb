@@ -12,15 +12,6 @@ require 'mocha/configuration'
 class StrictPositionalOrKeywordHashTest < Mocha::TestCase
   include Mocha::ParameterMatchers::Methods
 
-  def setup
-    @original = Mocha.configuration.strict_keyword_argument_matching?
-    Mocha.configure { |c| c.strict_keyword_argument_matching = true }
-  end
-
-  def teardown
-    Mocha.configure { |c| c.strict_keyword_argument_matching = @original }
-  end
-
   def test_should_match_non_last_hash_arg_with_hash_arg
     hash = { key_1: 1, key_2: 2 }
     matcher = build_matcher(hash)

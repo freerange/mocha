@@ -10,7 +10,6 @@ class StrictKeywordArgumentMatchingTest < Mocha::TestCase
 
   def setup
     setup_acceptance_test
-    Mocha.configure { |c| c.strict_keyword_argument_matching = true }
   end
 
   def teardown

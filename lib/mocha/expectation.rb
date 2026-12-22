@@ -227,14 +227,7 @@ module Mocha
     #
     # Note that if {#with} is called multiple times on the same expectation, the last call takes precedence; other calls are ignored.
     #
-    # Positional arguments were separated from keyword arguments in Ruby v3 (see {https://www.ruby-lang.org/en/news/2019/12/12/separation-of-positional-and-keyword-arguments-in-ruby-3-0 this article}). In relation to this a new configuration option ({Configuration#strict_keyword_argument_matching=}) is available in Ruby >= 2.7.
-    #
-    # When {Configuration#strict_keyword_argument_matching=} is set to +false+ (which is the default in Ruby v2.7), a positional +Hash+ and a set of keyword arguments passed to {#with} are treated the same for the purposes of parameter matching. However, a deprecation warning will be displayed if a positional +Hash+ matches a set of keyword arguments or vice versa.
-    #
-    # When {Configuration#strict_keyword_argument_matching=} is set to +true+ (which is the default in Ruby >= v3.0), an actual positional +Hash+ will not match an expected set of keyword arguments; and vice versa, an actual set of keyword arguments will not match an expected positional +Hash+, i.e. the parameter matching is stricter.
-    #
     # @see ParameterMatchers
-    # @see Configuration#strict_keyword_argument_matching=
     #
     # @param [Array<Object,ParameterMatchers::BaseMethods>] expected_parameters_or_matchers expected parameter values or parameter matchers.
     # @yield optional block specifying custom matching.
@@ -264,12 +257,7 @@ module Mocha
     #   object.expected_method(['string1'], 'any-old-value')
     #   # => verify fails
     #
-    # @example Loose keyword argument matching (default in Ruby v2.7).
-    #
-    #   Mocha.configure do |c|
-    #     c.strict_keyword_argument_matching = false
-    #   end
-    #
+    # @example Strict keyword argument matching.
     #   class Example
     #     def foo(a, bar:); end
     #   end
@@ -277,22 +265,7 @@ module Mocha
     #   example = Example.new
     #   example.expects(:foo).with('a', bar: 'b')
     #   example.foo('a', { bar: 'b' })
-    #   # This passes the test, but would result in an ArgumentError in practice
-    #
-    # @example Strict keyword argument matching (default in Ruby >= 3.0).
-    #
-    #   Mocha.configure do |c|
-    #     c.strict_keyword_argument_matching = true
-    #   end
-    #
-    #   class Example
-    #     def foo(a, bar:); end
-    #   end
-    #
-    #   example = Example.new
-    #   example.expects(:foo).with('a', bar: 'b')
-    #   example.foo('a', { bar: 'b' })
-    #   # This now fails as expected
+    #   # This fails as expected
     #
     # @example Using a block argument to expect the method to be called with a value divisible by 4.
     #   object = mock()
