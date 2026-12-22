@@ -57,7 +57,7 @@ class ObjectInspectTest < Mocha::TestCase
 
   def string_representation(id:, klass:)
     address = id * 2
-    address += 0x100000000 if address < 0
+    address += 0x100000000 if address.negative?
     "#<#{klass}:0x#{Kernel.format('%<address>x', address: address)}>"
   end
 end

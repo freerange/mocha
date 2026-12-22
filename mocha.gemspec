@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 lib = File.expand_path('lib', __dir__)
 $LOAD_PATH.unshift lib unless $LOAD_PATH.include?(lib)
 require 'mocha/version'
@@ -5,13 +7,13 @@ require 'mocha/version'
 DESCRIPTION =
   'A library for mocking and stubbing with a unified, simple and readable syntax ' \
   'for both full & partial mocking. Built-in support for Minitest and Test::Unit. ' \
-  'Supported by many other test frameworks, e.g. RSpec.'.freeze
+  'Supported by many other test frameworks, e.g. RSpec.'
 
 Gem::Specification.new do |s|
   s.name = 'mocha'
   s.version = Mocha::VERSION
   s.licenses = ['MIT', 'BSD-2-Clause']
-  s.required_ruby_version = '>= 2.2'
+  s.required_ruby_version = '>= 2.3'
 
   s.authors = ['James Mead']
   s.description = DESCRIPTION

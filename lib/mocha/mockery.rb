@@ -63,7 +63,7 @@ module Mocha
 
         instance.teardown(origin)
       ensure
-        @instances.pop unless @instances.nil?
+        @instances&.pop
       end
     end
 

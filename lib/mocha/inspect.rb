@@ -7,7 +7,7 @@ module Mocha
     module ObjectMethods
       def mocha_inspect
         address = __id__ * 2
-        address += 0x100000000 if address < 0
+        address += 0x100000000 if address.negative?
         inspect =~ /#</ ? "#<#{self.class}:0x#{Kernel.format('%<address>x', address: address)}>" : inspect
       end
     end
