@@ -66,6 +66,6 @@ class DisplayMatchingInvocationsAlongsideExpectationsTest < Mocha::TestCase
   def assert_invocations(test_result, *invocations)
     assert_failed(test_result)
     assert_equal invocations.unshift('satisfied expectations:'),
-                 test_result.failure_message_lines[-invocations.size..-1]
+                 test_result.failure_message_lines[-invocations.size..]
   end
 end
