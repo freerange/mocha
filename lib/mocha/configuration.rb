@@ -45,7 +45,7 @@ module Mocha
       stubbing_non_existent_method: :allow,
       stubbing_non_public_method: :allow,
       display_matching_invocations_on_failure: false,
-      strict_keyword_argument_matching: Mocha::RUBY_V30_PLUS
+      strict_keyword_argument_matching: true
     }.freeze
 
     attr_reader :options
@@ -271,8 +271,6 @@ module Mocha
     #   example.foo('a', { bar: 'b' })
     #   # This now fails as expected
     def strict_keyword_argument_matching=(value)
-      raise 'Strict keyword argument matching requires Ruby 2.7 and above.' unless Mocha::RUBY_V27_PLUS
-
       @options[:strict_keyword_argument_matching] = value
     end
 

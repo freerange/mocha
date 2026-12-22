@@ -48,7 +48,7 @@ module Mocha
         elsif Mocha.configuration.strict_keyword_argument_matching?
           false
         else
-          deprecation_warning(actual_value, @expected_value) if Mocha::RUBY_V27_PLUS
+          deprecation_warning(actual_value, @expected_value)
           true
         end
       end
