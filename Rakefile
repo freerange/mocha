@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 require 'bundler'
 namespace 'rubygems' do
   Bundler::GemHelper.install_tasks
