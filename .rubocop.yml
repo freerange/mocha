@@ -31,10 +31,6 @@ Style/Documentation:
 Style/IfUnlessModifier:
   Enabled: false
 
-# Lambda literal syntax has only been supported since Ruby v2.0
-Style/Lambda:
-  EnforcedStyle: lambda
-
 # Symbol array literal syntax has only been supported since Ruby v2.0
 Style/SymbolArray:
   Enabled: false
