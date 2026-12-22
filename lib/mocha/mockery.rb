@@ -102,7 +102,7 @@ module Mocha
         raise ExpectationErrorFactory.build(message, backtrace)
       end
       expectations.reject(&:used?).each do |expectation|
-        signature_proc = lambda { expectation.method_signature }
+        signature_proc = -> { expectation.method_signature }
         check(:stubbing_method_unnecessarily, 'method unnecessarily', signature_proc, expectation.backtrace)
       end
     end
@@ -138,7 +138,7 @@ module Mocha
     end
 
     def on_stubbing(object, method)
-      signature_proc = lambda { "#{object.mocha_inspect}.#{method}" }
+      signature_proc = -> { "#{object.mocha_inspect}.#{method}" }
       check(:stubbing_non_existent_method, 'non-existent method', signature_proc) do
         !(object.stubba_class.__method_exists__?(method) || object.stubba_respond_to?(method))
       end

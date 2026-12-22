@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require File.expand_path('../../test_helper', __FILE__)
+require File.expand_path('../test_helper', __dir__)
 require 'mocha/any_instance_receiver'
 
 class AnyInstanceReceiverTest < Mocha::TestCase
@@ -34,6 +34,6 @@ class AnyInstanceReceiverTest < Mocha::TestCase
     parent = FakeAnyInstanceClass.new(grandparent, :parent_mocha)
     klass = FakeAnyInstanceClass.new(parent, :mocha)
     receiver = AnyInstanceReceiver.new(klass)
-    assert_equal [:mocha, :parent_mocha, :grandparent_mocha], receiver.mocks
+    assert_equal %i[mocha parent_mocha grandparent_mocha], receiver.mocks
   end
 end

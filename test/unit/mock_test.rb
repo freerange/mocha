@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require File.expand_path('../../test_helper', __FILE__)
+require File.expand_path('../test_helper', __dir__)
 require 'mocha/macos_version'
 require 'mocha/mockery'
 require 'mocha/mock'
@@ -51,7 +51,7 @@ class MockTest < Mocha::TestCase
     MACOS && MACOS_VERSION >= MACOS_MOJAVE_VERSION ? [:syscall] : []
 
   JRUBY_EXCLUDED_METHODS =
-    RUBY_PLATFORM == 'java' ? [:syscall, :fork] : []
+    RUBY_PLATFORM == 'java' ? %i[syscall fork] : []
 
   EXCLUDED_METHODS = [
     :object_id,

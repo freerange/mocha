@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require File.expand_path('../acceptance_test_helper', __FILE__)
+require File.expand_path('acceptance_test_helper', __dir__)
 
 class StubAnyInstanceMethodTest < Mocha::TestCase
   include AcceptanceTestHelper

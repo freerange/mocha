@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require File.expand_path('../acceptance_test_helper', __FILE__)
+require File.expand_path('acceptance_test_helper', __dir__)
 
 require 'hashlike'
 
@@ -359,7 +359,7 @@ class ParameterMatcherTest < Mocha::TestCase
   def test_should_match_parameters_when_values_add_up_to_ten
     test_result = run_as_test do
       mock = mock()
-      matcher = lambda { |*values| values.inject(0) { |sum, n| sum + n } == 10 }
+      matcher = ->(*values) { values.inject(0) { |sum, n| sum + n } == 10 }
       mock.expects(:method).with(&matcher)
       mock.method(1, 2, 3, 4)
     end
@@ -369,7 +369,7 @@ class ParameterMatcherTest < Mocha::TestCase
   def test_should_not_match_parameters_when_values_do_not_add_up_to_ten
     test_result = run_as_test do
       mock = mock()
-      matcher = lambda { |*values| values.inject(0) { |sum, n| sum + n } == 10 }
+      matcher = ->(*values) { values.inject(0) { |sum, n| sum + n } == 10 }
       mock.expects(:method).with(&matcher)
       mock.method(1, 2, 3, 4, 5)
     end
