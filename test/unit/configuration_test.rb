@@ -42,26 +42,12 @@ class ConfigurationTest < Mocha::TestCase
     assert_equal :allow, Mocha.configuration.stubbing_method_unnecessarily
   end
 
-  if Mocha::RUBY_V30_PLUS
-    def test_strict_keyword_argument_matching_works_is_true_by_default_in_ruby_3_0_and_above
-      assert Mocha.configuration.strict_keyword_argument_matching?
-    end
-  elsif Mocha::RUBY_V27_PLUS
-    def test_strict_keyword_argument_matching_works_is_false_by_default_in_ruby_2_7
-      assert !Mocha.configuration.strict_keyword_argument_matching?
-    end
+  def test_strict_keyword_argument_matching_works_is_true_by_default_in_ruby_3_0_and_above
+    assert Mocha.configuration.strict_keyword_argument_matching?
   end
 
-  if Mocha::RUBY_V27_PLUS
-    def test_enabling_strict_keyword_argument_matching_works_in_ruby_2_7_and_above
-      Mocha.configure { |c| c.strict_keyword_argument_matching = true }
-      assert Mocha.configuration.strict_keyword_argument_matching?
-    end
-  else
-    def test_enabling_strict_keyword_argument_matching_raises_error_if_below_ruby_2_7
-      assert_raises(RuntimeError, 'Strict keyword argument matching requires Ruby 2.7 and above.') do
-        Mocha.configure { |c| c.strict_keyword_argument_matching = true }
-      end
-    end
+  def test_enabling_strict_keyword_argument_matching_works_in_ruby_2_7_and_above
+    Mocha.configure { |c| c.strict_keyword_argument_matching = true }
+    assert Mocha.configuration.strict_keyword_argument_matching?
   end
 end

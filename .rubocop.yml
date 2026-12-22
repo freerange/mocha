@@ -8,7 +8,7 @@ inherit_mode:
     - Include
 
 AllCops:
-  TargetRubyVersion: 2.3
+  TargetRubyVersion: 3.0
 
   Include:
     - "**/Gemfile.*"
