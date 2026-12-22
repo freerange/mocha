@@ -68,10 +68,6 @@ Layout/AccessModifierIndentation:
 Layout/LineLength:
   AllowedPatterns: ['\A\s*#']
 
-# It's not possible to set TargetRubyVersion to Ruby < v2.2
-Gemspec/RequiredRubyVersion:
-  Enabled: false
-
 # This cop is useful for required environment variables, but not for optional ones
 Style/FetchEnvVar:
   AllowedVariables:
