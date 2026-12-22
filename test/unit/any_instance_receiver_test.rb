@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require File.expand_path('../../test_helper', __FILE__)
+require File.expand_path('../test_helper', __dir__)
 require 'mocha/any_instance_receiver'
 
 class AnyInstanceReceiverTest < Mocha::TestCase

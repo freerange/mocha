@@ -1,4 +1,4 @@
-lib = File.expand_path('../lib/', __FILE__)
+lib = File.expand_path('lib', __dir__)
 $LOAD_PATH.unshift lib unless $LOAD_PATH.include?(lib)
 require 'mocha/version'
 
@@ -17,7 +17,7 @@ Gem::Specification.new do |s|
   s.description = DESCRIPTION
   s.email = 'mocha-developer@googlegroups.com'
 
-  s.files = Dir.chdir(File.expand_path('..', __FILE__)) do
+  s.files = Dir.chdir(File.expand_path(__dir__)) do
     `git ls-files -z`.split("\x0").reject { |f| f.match(%r{^(docs|test)/}) }
   end
   s.files.delete('.circleci/config.yml')

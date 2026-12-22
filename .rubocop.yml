@@ -26,10 +26,6 @@ Style/Alias:
 Style/Documentation:
   Enabled: false
 
-# Kernel#__dir__ has only been available since Ruby v2.0
-Style/ExpandPathArguments:
-  Enabled: false
-
 # I'm not keen on this cop, because it's easy to miss the conditional
 # I think the results are particularly unhelpful when Metrics/LineLength is big
 Style/IfUnlessModifier:

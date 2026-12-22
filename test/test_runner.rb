@@ -31,12 +31,12 @@ module TestRunner
       minitest_version_supported = Gem::Requirement.new('>= 5.0.0').satisfied_by?(minitest_version)
       raise "Minitest v#{minitest_version} not supported" unless minitest_version_supported
 
-      require File.expand_path('../minitest_result', __FILE__)
+      require File.expand_path('minitest_result', __dir__)
       tests.each(&:run)
       Minitest::Runnable.runnables.delete(test_class)
       test_result = MinitestResult.new(tests)
     else
-      require File.expand_path('../test_unit_result', __FILE__)
+      require File.expand_path('test_unit_result', __dir__)
       test_result = TestUnitResult.build_test_result
       tests.each do |test|
         test.run(test_result) {}

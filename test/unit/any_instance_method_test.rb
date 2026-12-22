@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-require File.expand_path('../../test_helper', __FILE__)
+require File.expand_path('../test_helper', __dir__)
 require 'mocha/ruby_version'
 require 'method_definer'
 require 'mocha/class_methods'
