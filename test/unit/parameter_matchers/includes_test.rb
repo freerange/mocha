@@ -13,7 +13,7 @@ class IncludesTest < Mocha::TestCase
 
   def test_should_match_object_including_value
     matcher = includes(:x)
-    assert matcher.matches?([[:x, :y, :z]])
+    assert matcher.matches?([%i[x y z]])
   end
 
   def test_should_match_object_including_array_value
@@ -23,17 +23,17 @@ class IncludesTest < Mocha::TestCase
 
   def test_should_match_object_including_all_values
     matcher = includes(:x, :y, :z)
-    assert matcher.matches?([[:x, :y, :z]])
+    assert matcher.matches?([%i[x y z]])
   end
 
   def test_should_not_match_object_that_does_not_include_value
     matcher = includes(:not_included)
-    assert !matcher.matches?([[:x, :y, :z]])
+    assert !matcher.matches?([%i[x y z]])
   end
 
   def test_should_not_match_object_that_does_not_include_any_one_value
     matcher = includes(:x, :y, :z, :not_included)
-    assert !matcher.matches?([[:x, :y, :z]])
+    assert !matcher.matches?([%i[x y z]])
   end
 
   def test_should_describe_matcher_with_one_item

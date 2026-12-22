@@ -51,7 +51,7 @@ class MockTest < Mocha::TestCase
     MACOS && MACOS_VERSION >= MACOS_MOJAVE_VERSION ? [:syscall] : []
 
   JRUBY_EXCLUDED_METHODS =
-    RUBY_PLATFORM == 'java' ? [:syscall, :fork] : []
+    RUBY_PLATFORM == 'java' ? %i[syscall fork] : []
 
   EXCLUDED_METHODS = [
     :object_id,

@@ -114,8 +114,8 @@ class HasEntryTest < Mocha::TestCase
   end
 
   def test_should_match_array_as_key
-    matcher = has_entry([:key_1, :key_2] => 'value_1')
-    assert matcher.matches?([{ [:key_1, :key_2] => 'value_1', key_3: 'value_2' }])
+    matcher = has_entry(%i[key_1 key_2] => 'value_1')
+    assert matcher.matches?([{ %i[key_1 key_2] => 'value_1', key_3: 'value_2' }])
   end
 
   def test_should_match_array_as_value

@@ -34,6 +34,6 @@ class AnyInstanceReceiverTest < Mocha::TestCase
     parent = FakeAnyInstanceClass.new(grandparent, :parent_mocha)
     klass = FakeAnyInstanceClass.new(parent, :mocha)
     receiver = AnyInstanceReceiver.new(klass)
-    assert_equal [:mocha, :parent_mocha, :grandparent_mocha], receiver.mocks
+    assert_equal %i[mocha parent_mocha grandparent_mocha], receiver.mocks
   end
 end

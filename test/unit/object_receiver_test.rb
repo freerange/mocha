@@ -48,6 +48,6 @@ class ObjectReceiverTest < Mocha::TestCase
     parent = FakeClass.new(grandparent, :parent_mocha)
     klass = FakeClass.new(parent, :mocha)
     receiver = ObjectReceiver.new(klass)
-    assert_equal [:mocha, :parent_mocha, :grandparent_mocha], receiver.mocks
+    assert_equal %i[mocha parent_mocha grandparent_mocha], receiver.mocks
   end
 end
