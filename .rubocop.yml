@@ -48,10 +48,6 @@ Style/CaseEquality:
 Style/Semicolon:
   Enabled: false
 
-# Enabling this cop results in an "Infinite loop detected" exception
-Layout/AccessModifierIndentation:
-  Enabled: false
-
 # Allow long comment lines, e.g. YARD documentation
 Layout/LineLength:
   AllowedPatterns: ['\A\s*#']
