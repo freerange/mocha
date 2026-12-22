@@ -7,7 +7,7 @@ require 'mocha/version'
 DESCRIPTION =
   'A library for mocking and stubbing with a unified, simple and readable syntax ' \
   'for both full & partial mocking. Built-in support for Minitest and Test::Unit. ' \
-  'Supported by many other test frameworks, e.g. RSpec.'.freeze
+  'Supported by many other test frameworks, e.g. RSpec.'
 
 Gem::Specification.new do |s|
   s.name = 'mocha'
