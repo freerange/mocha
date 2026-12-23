@@ -11,9 +11,7 @@ class ObjectReceiverTest < Mocha::TestCase
       @mocha = mocha
     end
 
-    def mocha(_instantiate)
-      @mocha
-    end
+    attr_reader :mocha
 
     def is_a?(_klass)
       false
@@ -21,15 +19,11 @@ class ObjectReceiverTest < Mocha::TestCase
   end
 
   class FakeClass
-    attr_reader :superclass
+    attr_reader :superclass, :mocha
 
     def initialize(superclass, mocha)
       @superclass = superclass
       @mocha = mocha
-    end
-
-    def mocha(_instantiate)
-      @mocha
     end
 
     def is_a?(klass)

@@ -8,12 +8,10 @@ class AnyInstanceReceiverTest < Mocha::TestCase
 
   class FakeAnyInstanceClass
     class AnyInstance
+      attr_reader :mocha
+
       def initialize(mocha)
         @mocha = mocha
-      end
-
-      def mocha(_instantiate)
-        @mocha
       end
     end
 
