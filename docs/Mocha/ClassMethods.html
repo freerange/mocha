@@ -6,13 +6,13 @@
 <title>
   Module: Mocha::ClassMethods
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::ClassMethods";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -78,16 +80,15 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/class_methods.rb</dd>
+    <dd>lib/mocha/class_methods.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Methods added to all classes to allow mocking and stubbing on real (i.e. non-mock) objects.</p>
-
+    <p>Methods added to all classes to allow mocking and stubbing on real (i.e. non-mock) objects.</p>
 
   </div>
 </div>
@@ -126,14 +127,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>A mock object which will detect calls to any instance of this class.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>A mock object which will detect calls to any instance of this class.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -153,9 +153,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns a mock object which will detect calls to any instance of this class.</p>
-
+    <p>Returns a mock object which will detect calls to any instance of this class.</p>
 
   </div>
 </div>
@@ -165,9 +163,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Return false to invocation of <tt>Product#save</tt> for any instance of <code>Product</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Return false to invocation of <code>Product#save</code> for any instance of <code>Product</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='const'>Product</span><span class='period'>.</span><span class='id identifier rubyid_any_instance'>any_instance</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:save</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='kw'>false</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_product_1'>product_1</span> <span class='op'>=</span> <span class='const'>Product</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
@@ -188,9 +184,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>a mock object which will detect calls to any instance of this class.</p>
-</div>
+        <div class='inline'><p>a mock object which will detect calls to any instance of this class.</p></div>
       
     </li>
   
@@ -206,9 +200,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if attempting to stub method which is not allowed.</p>
-</div>
+        <div class='inline'><p>if attempting to stub method which is not allowed.</p></div>
       
     </li>
   
@@ -220,16 +212,16 @@
       <pre class="lines">
 
 
+43
+44
+45
+46
 47
 48
-49
-50
-51
-52
-53</pre>
+49</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/class_methods.rb', line 47</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/class_methods.rb', line 43</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_any_instance'>any_instance</span>
   <span class='kw'>if</span> <span class='id identifier rubyid_frozen?'>frozen?</span>
@@ -248,9 +240,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:10 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

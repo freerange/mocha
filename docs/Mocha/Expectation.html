@@ -6,13 +6,13 @@
 <title>
   Class: Mocha::Expectation
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::Expectation";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,16 +96,15 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/expectation.rb</dd>
+    <dd>lib/mocha/expectation.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Methods on expectations returned from <span class='object_link'><a href="Mock.html#expects-instance_method" title="Mocha::Mock#expects (method)">Mock#expects</a></span>, <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span>, <span class='object_link'><a href="ObjectMethods.html#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">ObjectMethods#expects</a></span> and <span class='object_link'><a href="ObjectMethods.html#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">ObjectMethods#stubs</a></span>.</p>
-
+    <p>Methods on expectations returned from <span class='object_link'><a href="Mock.html#expects-instance_method" title="Mocha::Mock#expects (method)">Mock#expects</a></span>, <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span>, <span class='object_link'><a href="ObjectMethods.html#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">ObjectMethods#expects</a></span> and <span class='object_link'><a href="ObjectMethods.html#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">ObjectMethods#stubs</a></span>.</p>
 
   </div>
 </div>
@@ -142,9 +143,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called at least a <code>minimum_number_of_times</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called at least a <code>minimum_number_of_times</code>.</p></div></span>
   
 </li>
 
@@ -166,9 +165,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called at least once.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called at least once.</p></div></span>
   
 </li>
 
@@ -190,9 +187,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called at most a <code>maximum_number_of_times</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called at most a <code>maximum_number_of_times</code>.</p></div></span>
   
 </li>
 
@@ -214,9 +209,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called at most once.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called at most once.</p></div></span>
   
 </li>
 
@@ -238,9 +231,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Constrains the expectation so that it must be invoked at the current point in the <code>sequence</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Constrains the expectation so that it must be invoked at the current point in the <code>sequence</code>.</p></div></span>
   
 </li>
 
@@ -262,9 +253,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that when the expected method is called, it yields multiple times per invocation with the specified <code>parameter_groups</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that when the expected method is called, it yields multiple times per invocation with the specified <code>parameter_groups</code>.</p></div></span>
   
 </li>
 
@@ -286,9 +275,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must never be called.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must never be called.</p></div></span>
   
 </li>
 
@@ -310,9 +297,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called exactly once.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called exactly once.</p></div></span>
   
 </li>
 
@@ -334,9 +319,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that when the expected method is called, it raises the specified <code>exception</code> with the specified <code>message</code> i.e.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that when the expected method is called, it raises the specified <code>exception</code> with the specified <code>message</code> i.e.</p></div></span>
   
 </li>
 
@@ -358,9 +341,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that when the expected method is called, it returns the specified <code>value</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that when the expected method is called, it returns the specified <code>value</code>.</p></div></span>
   
 </li>
 
@@ -382,9 +363,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>The same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Expectation</a></span> methods to be chained.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>The same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Expectation</a></span> methods to be chained.</p></div></span>
   
 </li>
 
@@ -406,9 +385,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called exactly three times.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called exactly three times.</p></div></span>
   
 </li>
 
@@ -430,9 +407,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that when the expected method is called, it throws the specified <code>tag</code> with the specific return value <code>object</code> i.e.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that when the expected method is called, it throws the specified <code>tag</code> with the specific return value <code>object</code> i.e.</p></div></span>
   
 </li>
 
@@ -454,9 +429,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the number of invocations of the expected method must be within a specified range or exactly equal to a specified number.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the number of invocations of the expected method must be within a specified range or exactly equal to a specified number.</p></div></span>
   
 </li>
 
@@ -478,9 +451,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called exactly twice.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called exactly twice.</p></div></span>
   
 </li>
 
@@ -502,9 +473,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Constrains the expectation to occur only when the <code>state_machine</code> is in the state specified by <code>state_predicate</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Constrains the expectation to occur only when the <code>state_machine</code> is in the state specified by <code>state_predicate</code>.</p></div></span>
   
 </li>
 
@@ -526,9 +495,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called with <code>expected_parameters_or_matchers</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called with <code>expected_parameters_or_matchers</code>.</p></div></span>
   
 </li>
 
@@ -550,9 +517,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called with a block.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called with a block.</p></div></span>
   
 </li>
 
@@ -574,9 +539,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that the expected method must be called without a block.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that the expected method must be called without a block.</p></div></span>
   
 </li>
 
@@ -598,14 +561,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Modifies expectation so that when the expected method is called, it yields to the block with the specified <code>parameters</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Modifies expectation so that when the expected method is called, it yields to the block with the specified <code>parameters</code>.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -625,9 +587,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called at least a <code>minimum_number_of_times</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called at least a <code>minimum_number_of_times</code>.</p>
 
   </div>
 </div>
@@ -637,9 +597,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called at least twice.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called at least twice.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_at_least'>at_least</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span>
@@ -665,9 +623,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>minimum number of expected invocations.</p>
-</div>
+        <div class='inline'><p>minimum number of expected invocations.</p></div>
       
     </li>
   
@@ -684,9 +640,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -698,13 +652,13 @@
       <pre class="lines">
 
 
+163
 164
 165
-166
-167</pre>
+166</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 164</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 163</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_at_least'>at_least</span><span class='lparen'>(</span><span class='id identifier rubyid_minimum_number_of_times'>minimum_number_of_times</span><span class='rparen'>)</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_at_least'>at_least</span><span class='lparen'>(</span><span class='id identifier rubyid_minimum_number_of_times'>minimum_number_of_times</span><span class='rparen'>)</span>
@@ -726,9 +680,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called at least once. This is equivalent to calling <span class='object_link'><a href="#at_least-instance_method" title="Mocha::Expectation#at_least (method)">#at_least</a></span> with an argument of <code>1</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called at least once. This is equivalent to calling <span class='object_link'><a href="#at_least-instance_method" title="Mocha::Expectation#at_least (method)">#at_least</a></span> with an argument of <code>1</code>.</p>
 
   </div>
 </div>
@@ -738,9 +690,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called at least once.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called at least once.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_at_least_once'>at_least_once</span>
@@ -764,9 +714,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -778,12 +726,12 @@
       <pre class="lines">
 
 
+181
 182
-183
-184</pre>
+183</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 182</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 181</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_at_least_once'>at_least_once</span>
   <span class='id identifier rubyid_at_least'>at_least</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span>
@@ -804,9 +752,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called at most a <code>maximum_number_of_times</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called at most a <code>maximum_number_of_times</code>.</p>
 
   </div>
 </div>
@@ -816,9 +762,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called at most twice.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called at most twice.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_at_most'>at_most</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span>
@@ -843,9 +787,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>maximum number of expected invocations.</p>
-</div>
+        <div class='inline'><p>maximum number of expected invocations.</p></div>
       
     </li>
   
@@ -862,9 +804,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -876,13 +816,13 @@
       <pre class="lines">
 
 
+199
 200
 201
-202
-203</pre>
+202</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 200</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 199</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_at_most'>at_most</span><span class='lparen'>(</span><span class='id identifier rubyid_maximum_number_of_times'>maximum_number_of_times</span><span class='rparen'>)</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_at_most'>at_most</span><span class='lparen'>(</span><span class='id identifier rubyid_maximum_number_of_times'>maximum_number_of_times</span><span class='rparen'>)</span>
@@ -904,9 +844,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called at most once. This is equivalent to calling <span class='object_link'><a href="#at_most-instance_method" title="Mocha::Expectation#at_most (method)">#at_most</a></span> with an argument of <code>1</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called at most once. This is equivalent to calling <span class='object_link'><a href="#at_most-instance_method" title="Mocha::Expectation#at_most (method)">#at_most</a></span> with an argument of <code>1</code>.</p>
 
   </div>
 </div>
@@ -916,9 +854,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called at most once.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called at most once.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_at_most_once'>at_most_once</span>
@@ -942,9 +878,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -956,12 +890,12 @@
       <pre class="lines">
 
 
+217
 218
-219
-220</pre>
+219</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 218</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 217</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_at_most_once'>at_most_once</span>
   <span class='id identifier rubyid_at_most'>at_most</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span>
@@ -982,17 +916,11 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Constrains the expectation so that it must be invoked at the current point in the <code>sequence</code>.</p>
-
-<p>To expect a sequence of invocations, write the expectations in order and add the <tt>in_sequence(sequence)</tt> clause to each one.</p>
-
+    <p>Constrains the expectation so that it must be invoked at the current point in the <code>sequence</code>.</p>
+<p>To expect a sequence of invocations, write the expectations in order and add the <code>in_sequence(sequence)</code> clause to each one.</p>
 <p>Expectations in a <code>sequence</code> can have any invocation count.</p>
-
 <p>If an expectation in a sequence is stubbed, rather than expected, it can be skipped in the <code>sequence</code>.</p>
-
 <p>An expected method can appear in multiple sequences.</p>
-
 
   </div>
 </div>
@@ -1002,9 +930,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Ensure methods are invoked in a specified order.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Ensure methods are invoked in a specified order.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_breakfast'>breakfast</span> <span class='op'>=</span> <span class='id identifier rubyid_sequence'>sequence</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>breakfast</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 
@@ -1027,9 +953,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>sequence in which expected method should appear.</p>
-</div>
+        <div class='inline'><p>sequence in which expected method should appear.</p></div>
       
     </li>
   
@@ -1043,9 +967,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>more sequences in which expected method should appear.</p>
-</div>
+        <div class='inline'><p>more sequences in which expected method should appear.</p></div>
       
     </li>
   
@@ -1062,9 +984,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1083,13 +1003,13 @@
       <pre class="lines">
 
 
-643
-644
-645
-646</pre>
+615
+616
+617
+618</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 643</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 615</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_in_sequence'>in_sequence</span><span class='lparen'>(</span><span class='id identifier rubyid_sequence'>sequence</span><span class='comma'>,</span> <span class='op'>*</span><span class='id identifier rubyid_sequences'>sequences</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_sequences'>sequences</span><span class='period'>.</span><span class='id identifier rubyid_unshift'>unshift</span><span class='lparen'>(</span><span class='id identifier rubyid_sequence'>sequence</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_each'>each</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_seq'>seq</span><span class='op'>|</span> <span class='id identifier rubyid_add_in_sequence_ordering_constraint'>add_in_sequence_ordering_constraint</span><span class='lparen'>(</span><span class='id identifier rubyid_seq'>seq</span><span class='rparen'>)</span> <span class='rbrace'>}</span>
@@ -1111,11 +1031,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that when the expected method is called, it yields multiple times per invocation with the specified <code>parameter_groups</code>.</p>
-
-<p>If no block is provided, the method will still attempt to yield resulting in a <code>LocalJumpError</code>. Note that this is what would happen if a “real” (non-mock) method implementation tried to yield to a non-existent block.</p>
-
+    <p>Modifies expectation so that when the expected method is called, it yields multiple times per invocation with the specified <code>parameter_groups</code>.</p>
+<p>If no block is provided, the method will still attempt to yield resulting in a <code>LocalJumpError</code>. Note that this is what would happen if a &quot;real&quot; (non-mock) method implementation tried to yield to a non-existent block.</p>
 
   </div>
 </div>
@@ -1125,9 +1042,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>When <code>foreach</code> is called, the stub will invoke the block twice, the first time it passes [‘row1_col1’, ‘row1_col2’] as the parameters, and the second time it passes [‘row2_col1’, ”] as the parameters.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>When <code>foreach</code> is called, the stub will invoke the block twice, the first time it passes ['row1_col1', 'row1_col2'] as the parameters, and the second time it passes ['row2_col1', ''] as the parameters.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_csv'>csv</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_csv'>csv</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:foreach</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>path/to/file.csv</span><span class='tstring_end'>&quot;</span></span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_multiple_yields'>multiple_yields</span><span class='lparen'>(</span><span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>row1_col1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>row1_col2</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='comma'>,</span> <span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>row2_col1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='rparen'>)</span>
@@ -1136,9 +1051,7 @@
 <span class='id identifier rubyid_rows'>rows</span> <span class='comment'># =&gt; [[&#39;row1_col1&#39;, &#39;row1_col2&#39;], [&#39;row2_col1&#39;, &#39;&#39;]]</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Yield different groups of parameters on different invocations of the expected method. Simulating a situation where the CSV file at ‘path/to/file.csv’ has been modified between the two calls to <code>foreach</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Yield different groups of parameters on different invocations of the expected method. Simulating a situation where the CSV file at 'path/to/file.csv' has been modified between the two calls to <code>foreach</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_csv'>csv</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_csv'>csv</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:foreach</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>path/to/file.csv</span><span class='tstring_end'>&quot;</span></span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_multiple_yields'>multiple_yields</span><span class='lparen'>(</span><span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>old_row1_col1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>old_row1_col2</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='comma'>,</span> <span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>old_row2_col1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_multiple_yields'>multiple_yields</span><span class='lparen'>(</span><span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>new_row1_col1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='comma'>,</span> <span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>new_row2_col1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>new_row2_col2</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='rparen'>)</span>
@@ -1163,9 +1076,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>each element of <code>parameter_groups</code> should iself be an <code>Array</code> representing the parameters to be passed to the block for a single yield. Any element of <code>parameter_groups</code> that is not an <code>Array</code> is wrapped in an <code>Array</code>.</p>
-</div>
+        <div class='inline'><p>each element of <code>parameter_groups</code> should iself be an <code>Array</code> representing the parameters to be passed to the block for a single yield. Any element of <code>parameter_groups</code> that is not an <code>Array</code> is wrapped in an <code>Array</code>.</p></div>
       
     </li>
   
@@ -1182,9 +1093,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1203,13 +1112,13 @@
       <pre class="lines">
 
 
-430
-431
-432
-433</pre>
+402
+403
+404
+405</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 430</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 402</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_multiple_yields'>multiple_yields</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_parameter_groups'>parameter_groups</span><span class='rparen'>)</span>
   <span class='ivar'>@yield_parameters</span><span class='period'>.</span><span class='id identifier rubyid_add'>add</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_parameter_groups'>parameter_groups</span><span class='rparen'>)</span>
@@ -1231,9 +1140,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must never be called.</p>
-
+    <p>Modifies expectation so that the expected method must never be called.</p>
 
   </div>
 </div>
@@ -1243,9 +1150,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must never be called.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must never be called.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_never'>never</span>
@@ -1268,9 +1173,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1282,13 +1185,13 @@
       <pre class="lines">
 
 
+143
 144
 145
-146
-147</pre>
+146</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 144</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 143</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_never'>never</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_exactly'>exactly</span><span class='lparen'>(</span><span class='int'>0</span><span class='rparen'>)</span>
@@ -1310,11 +1213,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called exactly once. This is equivalent to calling <span class='object_link'><a href="#times-instance_method" title="Mocha::Expectation#times (method)">#times</a></span> with an argument of <code>1</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called exactly once. This is equivalent to calling <span class='object_link'><a href="#times-instance_method" title="Mocha::Expectation#times (method)">#times</a></span> with an argument of <code>1</code>.</p>
 <p>Note that this is the default behaviour for an expectation, but you may wish to use it for clarity/emphasis.</p>
-
 
   </div>
 </div>
@@ -1324,9 +1224,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be invoked exactly once.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be invoked exactly once.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_once'>once</span>
@@ -1355,9 +1253,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1369,13 +1265,13 @@
       <pre class="lines">
 
 
+126
 127
 128
-129
-130</pre>
+129</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 127</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 126</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_once'>once</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_exactly'>exactly</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span>
@@ -1403,9 +1299,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that when the expected method is called, it raises the specified <code>exception</code> with the specified <code>message</code> i.e. calls <tt>Kernel#raise(exception, message)</tt>.</p>
-
+    <p>Modifies expectation so that when the expected method is called, it raises the specified <code>exception</code> with the specified <code>message</code> i.e. calls <code>Kernel#raise(exception, message)</code>.</p>
 
   </div>
 </div>
@@ -1415,27 +1309,21 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Raise specified exception if expected method is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Raise specified exception if expected method is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>Exception</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>message</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; raises exception of class Exception and with message &#39;message&#39;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Raise custom exception with extra constructor parameters by passing in an instance of the exception.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Raise custom exception with extra constructor parameters by passing in an instance of the exception.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>MyException</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>message</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; raises the specified instance of MyException</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Raise different exceptions on consecutive invocations of the expected method.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Raise different exceptions on consecutive invocations of the expected method.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>Exception1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>Exception2</span><span class='rparen'>)</span>
@@ -1443,9 +1331,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; raises exception of class Exception2</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Raise an exception on first invocation of expected method and then return values on subsequent invocations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Raise an exception on first invocation of expected method and then return values on subsequent invocations.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>Exception</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>2</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span>
@@ -1469,9 +1355,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>exception to be raised or message to be passed to RuntimeError.</p>
-</div>
+        <div class='inline'><p>exception to be raised or message to be passed to RuntimeError.</p></div>
       
     </li>
   
@@ -1487,9 +1371,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>exception message.</p>
-</div>
+        <div class='inline'><p>exception message.</p></div>
       
     </li>
   
@@ -1506,9 +1388,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1529,13 +1409,13 @@
       <pre class="lines">
 
 
-517
-518
-519
-520</pre>
+489
+490
+491
+492</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 517</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 489</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='id identifier rubyid_exception'>exception</span> <span class='op'>=</span> <span class='const'>RuntimeError</span><span class='comma'>,</span> <span class='id identifier rubyid_message'>message</span> <span class='op'>=</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='ivar'>@return_values</span> <span class='op'>+=</span> <span class='const'>ReturnValues</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='const'>ExceptionRaiser</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_exception'>exception</span><span class='comma'>,</span> <span class='id identifier rubyid_message'>message</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1561,9 +1441,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that when the expected method is called, it returns the specified <code>value</code>.</p>
-
+    <p>Modifies expectation so that when the expected method is called, it returns the specified <code>value</code>.</p>
 
   </div>
 </div>
@@ -1573,9 +1451,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Return the same value on every invocation.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Return the same value on every invocation.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:stubbed_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>result</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
@@ -1583,9 +1459,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubbed_method'>stubbed_method</span> <span class='comment'># =&gt; &#39;result&#39;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Return a different value on consecutive invocations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Return a different value on consecutive invocations.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:stubbed_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='rparen'>)</span>
@@ -1593,9 +1467,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubbed_method'>stubbed_method</span> <span class='comment'># =&gt; 2</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Alternative way to return a different value on consecutive invocations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Alternative way to return a different value on consecutive invocations.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>3</span><span class='rparen'>)</span>
@@ -1604,9 +1476,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; 3</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>May be called in conjunction with <span class='object_link'><a href="#raises-instance_method" title="Mocha::Expectation#raises (method)">#raises</a></span> on the same expectation.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>May be called in conjunction with <span class='object_link'><a href="#raises-instance_method" title="Mocha::Expectation#raises (method)">#raises</a></span> on the same expectation.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>Exception</span><span class='rparen'>)</span>
@@ -1615,9 +1485,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; raises exception of class Exception1</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Note that in Ruby a method returning multiple values is exactly equivalent to a method returning an <code>Array</code> of those values.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Note that in Ruby a method returning multiple values is exactly equivalent to a method returning an <code>Array</code> of those values.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='lbracket'>[</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='rbracket'>]</span><span class='rparen'>)</span>
@@ -1653,9 +1521,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>value to return on invocation of expected method.</p>
-</div>
+        <div class='inline'><p>value to return on invocation of expected method.</p></div>
       
     </li>
   
@@ -1688,9 +1554,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>values to return on consecutive invocations of expected method.</p>
-</div>
+        <div class='inline'><p>values to return on consecutive invocations of expected method.</p></div>
       
     </li>
   
@@ -1713,9 +1577,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1734,13 +1596,13 @@
       <pre class="lines">
 
 
-477
-478
-479
-480</pre>
+449
+450
+451
+452</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 477</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 449</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_values'>values</span><span class='rparen'>)</span>
   <span class='ivar'>@return_values</span> <span class='op'>+=</span> <span class='const'>ReturnValues</span><span class='period'>.</span><span class='id identifier rubyid_build'>build</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_values'>values</span><span class='rparen'>)</span>
@@ -1766,9 +1628,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-
+    <p>Returns the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
 
   </div>
 </div>
@@ -1778,9 +1638,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Using <span class='object_link'><a href="#then-instance_method" title="Mocha::Expectation#then (method)">#then</a></span> as syntactic sugar when specifying values to be returned and exceptions to be raised on consecutive invocations of the expected method.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Using <span class='object_link'><a href="#then-instance_method" title="Mocha::Expectation#then (method)">#then</a></span> as syntactic sugar when specifying values to be returned and exceptions to be raised on consecutive invocations of the expected method.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_raises'>raises</span><span class='lparen'>(</span><span class='const'>Exception</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>4</span><span class='rparen'>)</span>
@@ -1790,9 +1648,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; 4</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Using <span class='object_link'><a href="#then-instance_method" title="Mocha::Expectation#then (method)">#then</a></span> to change the <code>state</code> of a <code>state_machine</code> on the invocation of an expected method.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Using <span class='object_link'><a href="#then-instance_method" title="Mocha::Expectation#then (method)">#then</a></span> to change the <code>state</code> of a <code>state_machine</code> on the invocation of an expected method.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_power'>power</span> <span class='op'>=</span> <span class='id identifier rubyid_states'>states</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>power</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_starts_as'>starts_as</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>off</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 
@@ -1814,9 +1670,7 @@
         <span class="signature">#<strong>then</strong>  &#x21d2; <tt><span class='object_link'><a href="" title="Mocha::Expectation (class)">Expectation</a></span></tt> </span>
         <div class="docstring">
   <div class="discussion">
-    
-<p>Used as syntactic sugar to improve readability. It has no effect on state of the expectation.</p>
-
+    <p>Used as syntactic sugar to improve readability. It has no effect on state of the expectation.</p>
 
   </div>
 </div>
@@ -1831,9 +1685,7 @@
         <span class="signature">#<strong>then</strong>(state)  &#x21d2; <tt><span class='object_link'><a href="" title="Mocha::Expectation (class)">Expectation</a></span></tt> </span>
         <div class="docstring">
   <div class="discussion">
-    
-<p>Used to change the <code>state_machine</code> to the specified state when the expected invocation occurs.</p>
-
+    <p>Used to change the <code>state_machine</code> to the specified state when the expected invocation occurs.</p>
 
   </div>
 </div>
@@ -1851,9 +1703,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>state_machine.is(state_name) provides a mechanism to change the <code>state_machine</code> into the state specified by <code>state_name</code> when the expected method is invoked.</p>
-</div>
+        <div class='inline'><p>state_machine.is(state_name) provides a mechanism to change the <code>state_machine</code> into the state specified by <code>state_name</code> when the expected method is invoked.</p></div>
       
     </li>
   
@@ -1887,9 +1737,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1901,13 +1749,13 @@
       <pre class="lines">
 
 
-591
-592
-593
-594</pre>
+563
+564
+565
+566</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 591</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 563</span>
 
 <span class='kw'>def</span> <span class='kw'>then</span><span class='lparen'>(</span><span class='id identifier rubyid_state'>state</span> <span class='op'>=</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_add_side_effect'>add_side_effect</span><span class='lparen'>(</span><span class='const'>ChangeStateSideEffect</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_state'>state</span><span class='rparen'>)</span><span class='rparen'>)</span> <span class='kw'>if</span> <span class='id identifier rubyid_state'>state</span>
@@ -1929,9 +1777,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called exactly three times. This is equivalent to calling <span class='object_link'><a href="#times-instance_method" title="Mocha::Expectation#times (method)">#times</a></span> with an argument of <code>3</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called exactly three times. This is equivalent to calling <span class='object_link'><a href="#times-instance_method" title="Mocha::Expectation#times (method)">#times</a></span> with an argument of <code>3</code>.</p>
 
   </div>
 </div>
@@ -1941,9 +1787,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be invoked exactly three times.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be invoked exactly three times.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_thrice'>thrice</span>
@@ -1978,9 +1822,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -1992,13 +1834,13 @@
       <pre class="lines">
 
 
+75
 76
 77
-78
-79</pre>
+78</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 76</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 75</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_thrice'>thrice</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_exactly'>exactly</span><span class='lparen'>(</span><span class='int'>3</span><span class='rparen'>)</span>
@@ -2024,9 +1866,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that when the expected method is called, it throws the specified <code>tag</code> with the specific return value <code>object</code> i.e. calls <tt>Kernel#throw(tag, object)</tt>.</p>
-
+    <p>Modifies expectation so that when the expected method is called, it throws the specified <code>tag</code> with the specific return value <code>object</code> i.e. calls <code>Kernel#throw(tag, object)</code>.</p>
 
   </div>
 </div>
@@ -2036,27 +1876,21 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Throw tag when expected method is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Throw tag when expected method is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_throws'>throws</span><span class='lparen'>(</span><span class='symbol'>:done</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; throws tag :done</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Throw tag with return value <code>object</code> c.f. <tt>Kernel#throw</tt>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Throw tag with return value <code>object</code> c.f. <code>Kernel#throw</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_throws'>throws</span><span class='lparen'>(</span><span class='symbol'>:done</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>result</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; throws tag :done and causes catch block to return &#39;result&#39;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Throw different tags on consecutive invocations of the expected method.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Throw different tags on consecutive invocations of the expected method.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_throws'>throws</span><span class='lparen'>(</span><span class='symbol'>:done</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_throws'>throws</span><span class='lparen'>(</span><span class='symbol'>:continue</span><span class='rparen'>)</span>
@@ -2064,9 +1898,7 @@
 </span><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expected_method'>expected_method</span> <span class='comment'># =&gt; throws :continue</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Throw tag on first invocation of expected method and then return values for subsequent invocations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Throw tag on first invocation of expected method and then return values for subsequent invocations.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_throws'>throws</span><span class='lparen'>(</span><span class='symbol'>:done</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='int'>2</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span>
@@ -2088,9 +1920,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>tag to throw to transfer control to the active catch block.</p>
-</div>
+        <div class='inline'><p>tag to throw to transfer control to the active catch block.</p></div>
       
     </li>
   
@@ -2106,9 +1936,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>return value for the catch block.</p>
-</div>
+        <div class='inline'><p>return value for the catch block.</p></div>
       
     </li>
   
@@ -2125,9 +1953,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2148,13 +1974,13 @@
       <pre class="lines">
 
 
-556
-557
-558
-559</pre>
+528
+529
+530
+531</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 556</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 528</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_throws'>throws</span><span class='lparen'>(</span><span class='id identifier rubyid_tag'>tag</span><span class='comma'>,</span> <span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='kw'>nil</span><span class='rparen'>)</span>
   <span class='ivar'>@return_values</span> <span class='op'>+=</span> <span class='const'>ReturnValues</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='const'>Thrower</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_tag'>tag</span><span class='comma'>,</span> <span class='id identifier rubyid_object'>object</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2176,9 +2002,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the number of invocations of the expected method must be within a specified range or exactly equal to a specified number.</p>
-
+    <p>Modifies expectation so that the number of invocations of the expected method must be within a specified range or exactly equal to a specified number.</p>
 
   </div>
 </div>
@@ -2188,9 +2012,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Specifying an exact number of expected invocations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Specifying an exact number of expected invocations.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_times'>times</span><span class='lparen'>(</span><span class='int'>3</span><span class='rparen'>)</span>
@@ -2203,9 +2025,7 @@
 <span class='comment'># =&gt; verify fails</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Specifying a range for the number of expected invocations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Specifying a range for the number of expected invocations.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_times'>times</span><span class='lparen'>(</span><span class='int'>2</span><span class='op'>..</span><span class='int'>4</span><span class='rparen'>)</span>
@@ -2231,9 +2051,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>specifies the allowable range for the number of expected invocations or the specified number of expected invocations.</p>
-</div>
+        <div class='inline'><p>specifies the allowable range for the number of expected invocations or the specified number of expected invocations.</p></div>
       
     </li>
   
@@ -2250,9 +2068,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2264,13 +2080,13 @@
       <pre class="lines">
 
 
+46
 47
 48
-49
-50</pre>
+49</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 47</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 46</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_times'>times</span><span class='lparen'>(</span><span class='id identifier rubyid_range_or_number'>range_or_number</span><span class='rparen'>)</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_times'>times</span><span class='lparen'>(</span><span class='id identifier rubyid_range_or_number'>range_or_number</span><span class='rparen'>)</span>
@@ -2292,9 +2108,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called exactly twice. This is equivalent to calling <span class='object_link'><a href="#times-instance_method" title="Mocha::Expectation#times (method)">#times</a></span> with an argument of <code>2</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called exactly twice. This is equivalent to calling <span class='object_link'><a href="#times-instance_method" title="Mocha::Expectation#times (method)">#times</a></span> with an argument of <code>2</code>.</p>
 
   </div>
 </div>
@@ -2304,9 +2118,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be invoked exactly twice.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be invoked exactly twice.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_twice'>twice</span>
@@ -2338,9 +2150,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2352,13 +2162,13 @@
       <pre class="lines">
 
 
+101
 102
 103
-104
-105</pre>
+104</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 102</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 101</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_twice'>twice</span>
   <span class='ivar'>@cardinality</span><span class='period'>.</span><span class='id identifier rubyid_exactly'>exactly</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span>
@@ -2380,9 +2190,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Constrains the expectation to occur only when the <code>state_machine</code> is in the state specified by <code>state_predicate</code>.</p>
-
+    <p>Constrains the expectation to occur only when the <code>state_machine</code> is in the state specified by <code>state_predicate</code>.</p>
 
   </div>
 </div>
@@ -2392,9 +2200,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Using <span class='object_link'><a href="#when-instance_method" title="Mocha::Expectation#when (method)">#when</a></span> to only allow invocation of methods when “power” state machine is in the “on” state.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Using <span class='object_link'><a href="#when-instance_method" title="Mocha::Expectation#when (method)">#when</a></span> to only allow invocation of methods when &quot;power&quot; state machine is in the &quot;on&quot; state.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_power'>power</span> <span class='op'>=</span> <span class='id identifier rubyid_states'>states</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>power</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_starts_as'>starts_as</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>off</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 
@@ -2420,9 +2226,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p><tt>state_machine.is(state_name)</tt> provides a mechanism to determine whether the <code>state_machine</code> is in the state specified by <code>state_predicate</code> when the expected method is invoked.</p>
-</div>
+        <div class='inline'><p><code>state_machine.is(state_name)</code> provides a mechanism to determine whether the <code>state_machine</code> is in the state specified by <code>state_predicate</code> when the expected method is invoked.</p></div>
       
     </li>
   
@@ -2439,9 +2243,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2464,13 +2266,13 @@
       <pre class="lines">
 
 
-615
-616
-617
-618</pre>
+587
+588
+589
+590</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 615</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 587</span>
 
 <span class='kw'>def</span> <span class='kw'>when</span><span class='lparen'>(</span><span class='id identifier rubyid_state_predicate'>state_predicate</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_add_ordering_constraint'>add_ordering_constraint</span><span class='lparen'>(</span><span class='const'>InStateOrderingConstraint</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_state_predicate'>state_predicate</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2492,21 +2294,11 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called with <code>expected_parameters_or_matchers</code>.</p>
-
+    <p>Modifies expectation so that the expected method must be called with <code>expected_parameters_or_matchers</code>.</p>
 <p>May be used with Ruby literals or variables for exact matching or with parameter matchers for less-specific matching, e.g. <span class='object_link'><a href="ParameterMatchers/Methods.html#includes-instance_method" title="Mocha::ParameterMatchers::Methods#includes (method)">ParameterMatchers::Methods#includes</a></span>, <span class='object_link'><a href="ParameterMatchers/Methods.html#has_key-instance_method" title="Mocha::ParameterMatchers::Methods#has_key (method)">ParameterMatchers::Methods#has_key</a></span>, etc. See <span class='object_link'><a href="ParameterMatchers.html" title="Mocha::ParameterMatchers (module)">ParameterMatchers</a></span> for a list of all available parameter matchers.</p>
-
-<p>Alternatively a block argument can be passed to <span class='object_link'><a href="#with-instance_method" title="Mocha::Expectation#with (method)">#with</a></span> to implement custom parameter matching. The block receives the <tt>*actual_parameters</tt> as its arguments and should return <code>true</code> if they are acceptable or <code>false</code> otherwise. See the example below where a method is expected to be called with a value divisible by 4. The block argument takes precedence over <code>expected_parameters_or_matchers</code>. The block may be called multiple times per invocation of the expected method and so it should be idempotent.</p>
-
+<p>Alternatively a block argument can be passed to <span class='object_link'><a href="#with-instance_method" title="Mocha::Expectation#with (method)">#with</a></span> to implement custom parameter matching. The block receives the <code>*actual_parameters</code> as its arguments and should return <code>true</code> if they are acceptable or <code>false</code> otherwise. See the example below where a method is expected to be called with a value divisible by 4.
+The block argument takes precedence over <code>expected_parameters_or_matchers</code>. The block may be called multiple times per invocation of the expected method and so it should be idempotent.</p>
 <p>Note that if <span class='object_link'><a href="#with-instance_method" title="Mocha::Expectation#with (method)">#with</a></span> is called multiple times on the same expectation, the last call takes precedence; other calls are ignored.</p>
-
-<p>Positional arguments were separated from keyword arguments in Ruby v3 (see <a href="https://www.ruby-lang.org/en/news/2019/12/12/separation-of-positional-and-keyword-arguments-in-ruby-3-0" target="_parent" title="this article">this article</a>). In relation to this a new configuration option (<span class='object_link'><a href="Configuration.html#strict_keyword_argument_matching=-instance_method" title="Mocha::Configuration#strict_keyword_argument_matching= (method)">Configuration#strict_keyword_argument_matching=</a></span>) is available in Ruby &gt;= 2.7.</p>
-
-<p>When <span class='object_link'><a href="Configuration.html#strict_keyword_argument_matching=-instance_method" title="Mocha::Configuration#strict_keyword_argument_matching= (method)">Configuration#strict_keyword_argument_matching=</a></span> is set to <code>false</code> (which is the default in Ruby v2.7), a positional <code>Hash</code> and a set of keyword arguments passed to <span class='object_link'><a href="#with-instance_method" title="Mocha::Expectation#with (method)">#with</a></span> are treated the same for the purposes of parameter matching. However, a deprecation warning will be displayed if a positional <code>Hash</code> matches a set of keyword arguments or vice versa.</p>
-
-<p>When <span class='object_link'><a href="Configuration.html#strict_keyword_argument_matching=-instance_method" title="Mocha::Configuration#strict_keyword_argument_matching= (method)">Configuration#strict_keyword_argument_matching=</a></span> is set to <code>true</code> (which is the default in Ruby &gt;= v3.0), an actual positional <code>Hash</code> will not match an expected set of keyword arguments; and vice versa, an actual set of keyword arguments will not match an expected positional <code>Hash</code>, i.e. the parameter matching is stricter.</p>
-
 
   </div>
 </div>
@@ -2516,9 +2308,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called with exact parameter values.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called with exact parameter values.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='symbol'>:param1</span><span class='comma'>,</span> <span class='symbol'>:param2</span><span class='rparen'>)</span>
@@ -2531,9 +2321,7 @@
 <span class='comment'># =&gt; verify fails</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called with parameters matching parameter matchers.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called with parameters matching parameter matchers.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>string2</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='comma'>,</span> <span class='id identifier rubyid_anything'>anything</span><span class='rparen'>)</span>
@@ -2546,47 +2334,19 @@
 <span class='comment'># =&gt; verify fails</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Loose keyword argument matching (default in Ruby v2.7).</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Strict keyword argument matching.</p></div></h5>
       
-      <pre class="example code"><code>
-<span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
-  <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_strict_keyword_argument_matching'>strict_keyword_argument_matching</span> <span class='op'>=</span> <span class='kw'>false</span>
-<span class='kw'>end</span>
-
-<span class='kw'>class</span> <span class='const'>Example</span>
+      <pre class="example code"><code><span class='kw'>class</span> <span class='const'>Example</span>
   <span class='kw'>def</span> <span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='id identifier rubyid_a'>a</span><span class='comma'>,</span> <span class='label'>bar:</span><span class='rparen'>)</span><span class='semicolon'>;</span> <span class='kw'>end</span>
 <span class='kw'>end</span>
 
 <span class='id identifier rubyid_example'>example</span> <span class='op'>=</span> <span class='const'>Example</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
 <span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:foo</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 <span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='lbrace'>{</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span> <span class='rbrace'>}</span><span class='rparen'>)</span>
-<span class='comment'># This passes the test, but would result in an ArgumentError in practice</span></code></pre>
+<span class='comment'># This fails as expected</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Strict keyword argument matching (default in Ruby &gt;= 3.0).</p>
-</div></h5>
-      
-      <pre class="example code"><code>
-<span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
-  <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_strict_keyword_argument_matching'>strict_keyword_argument_matching</span> <span class='op'>=</span> <span class='kw'>true</span>
-<span class='kw'>end</span>
-
-<span class='kw'>class</span> <span class='const'>Example</span>
-  <span class='kw'>def</span> <span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='id identifier rubyid_a'>a</span><span class='comma'>,</span> <span class='label'>bar:</span><span class='rparen'>)</span><span class='semicolon'>;</span> <span class='kw'>end</span>
-<span class='kw'>end</span>
-
-<span class='id identifier rubyid_example'>example</span> <span class='op'>=</span> <span class='const'>Example</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
-<span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:foo</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
-<span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='lbrace'>{</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span> <span class='rbrace'>}</span><span class='rparen'>)</span>
-<span class='comment'># This now fails as expected</span></code></pre>
-    
-      
-        <h5 class="example_title"><div class='inline'>
-<p>Using a block argument to expect the method to be called with a value divisible by 4.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Using a block argument to expect the method to be called with a value divisible by 4.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='rparen'>)</span> <span class='lbrace'>{</span> <span class='op'>|</span><span class='id identifier rubyid_value'>value</span><span class='op'>|</span> <span class='id identifier rubyid_value'>value</span> <span class='op'>%</span> <span class='int'>4</span> <span class='op'>==</span> <span class='int'>0</span> <span class='rbrace'>}</span>
@@ -2599,9 +2359,7 @@
 <span class='comment'># =&gt; verify fails</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Extracting a custom matcher into an instance method on the test class.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Extracting a custom matcher into an instance method on the test class.</p></div></h5>
       
       <pre class="example code"><code><span class='kw'>class</span> <span class='const'>MyTest</span> <span class='op'>&lt;</span> <span class='const'>Minitest</span><span class='op'>::</span><span class='const'>Test</span>
   <span class='kw'>def</span> <span class='id identifier rubyid_test_expected_method_is_called_with_a_value_divisible_by_4'>test_expected_method_is_called_with_a_value_divisible_by_4</span>
@@ -2632,9 +2390,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected parameter values or parameter matchers.</p>
-</div>
+        <div class='inline'><p>expected parameter values or parameter matchers.</p></div>
       
     </li>
   
@@ -2651,9 +2407,7 @@
       
       
         
-        <div class='inline'>
-<p>optional block specifying custom matching.</p>
-</div>
+        <div class='inline'><p>optional block specifying custom matching.</p></div>
       
     </li>
   
@@ -2671,9 +2425,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameters with which expected method was invoked.</p>
-</div>
+        <div class='inline'><p>parameters with which expected method was invoked.</p></div>
       
     </li>
   
@@ -2689,9 +2441,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p><code>true</code> if <code>actual_parameters</code> are acceptable; <code>false</code> otherwise.</p>
-</div>
+        <div class='inline'><p><code>true</code> if <code>actual_parameters</code> are acceptable; <code>false</code> otherwise.</p></div>
       
     </li>
   
@@ -2707,9 +2457,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2720,8 +2468,6 @@
     
       <li><span class='object_link'><a href="ParameterMatchers.html" title="Mocha::ParameterMatchers (module)">ParameterMatchers</a></span></li>
     
-      <li><span class='object_link'><a href="Configuration.html#strict_keyword_argument_matching=-instance_method" title="Mocha::Configuration#strict_keyword_argument_matching= (method)">Configuration#strict_keyword_argument_matching=</a></span></li>
-    
   </ul>
 
 </div><table class="source_code">
@@ -2730,13 +2476,13 @@
       <pre class="lines">
 
 
-324
-325
-326
-327</pre>
+296
+297
+298
+299</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 324</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 296</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_expected_parameters_or_matchers'>expected_parameters_or_matchers</span><span class='comma'>,</span> <span class='op'>&amp;</span><span class='id identifier rubyid_matching_block'>matching_block</span><span class='rparen'>)</span>
   <span class='ivar'>@parameters_matcher</span> <span class='op'>=</span> <span class='const'>ParametersMatcher</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_expected_parameters_or_matchers'>expected_parameters_or_matchers</span><span class='comma'>,</span> <span class='kw'>self</span><span class='comma'>,</span> <span class='op'>&amp;</span><span class='id identifier rubyid_matching_block'>matching_block</span><span class='rparen'>)</span>
@@ -2758,9 +2504,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called with a block.</p>
-
+    <p>Modifies expectation so that the expected method must be called with a block.</p>
 
   </div>
 </div>
@@ -2770,9 +2514,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called with a block.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called with a block.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with_block_given'>with_block_given</span>
@@ -2797,9 +2539,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2811,13 +2551,13 @@
       <pre class="lines">
 
 
-344
-345
-346
-347</pre>
+316
+317
+318
+319</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 344</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 316</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_with_block_given'>with_block_given</span>
   <span class='ivar'>@block_matcher</span> <span class='op'>=</span> <span class='const'>BlockMatchers</span><span class='op'>::</span><span class='const'>BlockGiven</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
@@ -2839,9 +2579,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that the expected method must be called without a block.</p>
-
+    <p>Modifies expectation so that the expected method must be called without a block.</p>
 
   </div>
 </div>
@@ -2851,9 +2589,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Expected method must be called without a block.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Expected method must be called without a block.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:expected_method</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with_no_block_given'>with_no_block_given</span>
@@ -2878,9 +2614,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -2892,13 +2626,13 @@
       <pre class="lines">
 
 
-363
-364
-365
-366</pre>
+335
+336
+337
+338</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 363</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 335</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_with_no_block_given'>with_no_block_given</span>
   <span class='ivar'>@block_matcher</span> <span class='op'>=</span> <span class='const'>BlockMatchers</span><span class='op'>::</span><span class='const'>NoBlockGiven</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
@@ -2920,15 +2654,10 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Modifies expectation so that when the expected method is called, it yields to the block with the specified <code>parameters</code>.</p>
-
+    <p>Modifies expectation so that when the expected method is called, it yields to the block with the specified <code>parameters</code>.</p>
 <p>If no <code>parameters</code> are specified, it yields to the block without any parameters.</p>
-
-<p>If no block is provided, the method will still attempt to yield resulting in a <code>LocalJumpError</code>. Note that this is what would happen if a “real” (non-mock) method implementation tried to yield to a non-existent block.</p>
-
+<p>If no block is provided, the method will still attempt to yield resulting in a <code>LocalJumpError</code>. Note that this is what would happen if a &quot;real&quot; (non-mock) method implementation tried to yield to a non-existent block.</p>
 <p>May be called multiple times on the same expectation for consecutive invocations.</p>
-
 
   </div>
 </div>
@@ -2938,9 +2667,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Yield when expected method is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Yield when expected method is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_benchmark'>benchmark</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_benchmark'>benchmark</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:measure</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_yields'>yields</span>
@@ -2949,9 +2676,7 @@
 <span class='id identifier rubyid_yielded'>yielded</span> <span class='comment'># =&gt; true</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Yield parameters when expected method is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Yield parameters when expected method is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_fibonacci'>fibonacci</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_fibonacci'>fibonacci</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:next_pair</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_yields'>yields</span><span class='lparen'>(</span><span class='int'>0</span><span class='comma'>,</span> <span class='int'>1</span><span class='rparen'>)</span>
@@ -2960,9 +2685,7 @@
 <span class='id identifier rubyid_sum'>sum</span> <span class='comment'># =&gt; 1</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Yield different parameters on different invocations of the expected method.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Yield different parameters on different invocations of the expected method.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_fibonacci'>fibonacci</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_fibonacci'>fibonacci</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:next_pair</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_yields'>yields</span><span class='lparen'>(</span><span class='int'>0</span><span class='comma'>,</span> <span class='int'>1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_then'>then</span><span class='period'>.</span><span class='id identifier rubyid_yields'>yields</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>1</span><span class='rparen'>)</span>
@@ -2986,9 +2709,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameters to be yielded.</p>
-</div>
+        <div class='inline'><p>parameters to be yielded.</p></div>
       
     </li>
   
@@ -3005,9 +2726,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>the same expectation, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::Expectation (class)">Mocha::Expectation</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -3026,12 +2745,12 @@
       <pre class="lines">
 
 
-402
-403
-404</pre>
+374
+375
+376</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 402</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/expectation.rb', line 374</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_yields'>yields</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_parameters'>parameters</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_multiple_yields'>multiple_yields</span><span class='lparen'>(</span><span class='id identifier rubyid_parameters'>parameters</span><span class='rparen'>)</span>
@@ -3046,9 +2765,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:11 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

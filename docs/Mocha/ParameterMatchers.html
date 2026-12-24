@@ -6,13 +6,13 @@
 <title>
   Module: Mocha::ParameterMatchers
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::ParameterMatchers";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -78,8 +80,9 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/parameter_matchers.rb<span class="defines">,<br />
-  lib/mocha/parameter_matchers/not.rb,<br /> lib/mocha/parameter_matchers/is_a.rb,<br /> lib/mocha/parameter_matchers/all_of.rb,<br /> lib/mocha/parameter_matchers/any_of.rb,<br /> lib/mocha/parameter_matchers/equals.rb,<br /> lib/mocha/parameter_matchers/has_key.rb,<br /> lib/mocha/parameter_matchers/kind_of.rb,<br /> lib/mocha/parameter_matchers/anything.rb,<br /> lib/mocha/parameter_matchers/has_keys.rb,<br /> lib/mocha/parameter_matchers/includes.rb,<br /> lib/mocha/parameter_matchers/has_entry.rb,<br /> lib/mocha/parameter_matchers/has_value.rb,<br /> lib/mocha/parameter_matchers/optionally.rb,<br /> lib/mocha/parameter_matchers/has_entries.rb,<br /> lib/mocha/parameter_matchers/instance_of.rb,<br /> lib/mocha/parameter_matchers/base_methods.rb,<br /> lib/mocha/parameter_matchers/responds_with.rb,<br /> lib/mocha/parameter_matchers/any_parameters.rb,<br /> lib/mocha/parameter_matchers/equivalent_uri.rb,<br /> lib/mocha/parameter_matchers/regexp_matches.rb,<br /> lib/mocha/parameter_matchers/yaml_equivalent.rb,<br /> lib/mocha/parameter_matchers/instance_methods.rb,<br /> lib/mocha/parameter_matchers/positional_or_keyword_hash.rb</span>
+    <dd>lib/mocha/parameter_matchers.rb<span class="defines">,<br>
+  lib/mocha/parameter_matchers/not.rb,<br> lib/mocha/parameter_matchers/is_a.rb,<br> lib/mocha/parameter_matchers/all_of.rb,<br> lib/mocha/parameter_matchers/any_of.rb,<br> lib/mocha/parameter_matchers/equals.rb,<br> lib/mocha/parameter_matchers/has_key.rb,<br> lib/mocha/parameter_matchers/kind_of.rb,<br> lib/mocha/parameter_matchers/anything.rb,<br> lib/mocha/parameter_matchers/has_keys.rb,<br> lib/mocha/parameter_matchers/includes.rb,<br> lib/mocha/parameter_matchers/has_entry.rb,<br> lib/mocha/parameter_matchers/has_value.rb,<br> lib/mocha/parameter_matchers/optionally.rb,<br> lib/mocha/parameter_matchers/has_entries.rb,<br> lib/mocha/parameter_matchers/instance_of.rb,<br> lib/mocha/parameter_matchers/base_methods.rb,<br> lib/mocha/parameter_matchers/responds_with.rb,<br> lib/mocha/parameter_matchers/any_parameters.rb,<br> lib/mocha/parameter_matchers/equivalent_uri.rb,<br> lib/mocha/parameter_matchers/regexp_matches.rb,<br> lib/mocha/parameter_matchers/yaml_equivalent.rb,<br> lib/mocha/parameter_matchers/instance_methods.rb,<br> lib/mocha/parameter_matchers/positional_or_keyword_hash.rb</span>
+
 </dd>
   </dl>
   
@@ -87,9 +90,7 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Matcher classes used as parameters for <span class='object_link'><a href="Expectation.html#with-instance_method" title="Mocha::Expectation#with (method)">Expectation#with</a></span> to restrict the parameter values which will match the expectation. Can be nested. Build matcher instances in tests using methods in <span class='object_link'><a href="ParameterMatchers/Methods.html" title="Mocha::ParameterMatchers::Methods (module)">Methods</a></span>, e.g. <span class='object_link'><a href="ParameterMatchers/Methods.html#includes-instance_method" title="Mocha::ParameterMatchers::Methods#includes (method)">Methods#includes</a></span>.</p>
-
+    <p>Matcher classes used as parameters for <span class='object_link'><a href="Expectation.html#with-instance_method" title="Mocha::Expectation#with (method)">Expectation#with</a></span> to restrict the parameter values which will match the expectation. Can be nested. Build matcher instances in tests using methods in <span class='object_link'><a href="ParameterMatchers/Methods.html" title="Mocha::ParameterMatchers::Methods (module)">Methods</a></span>, e.g. <span class='object_link'><a href="ParameterMatchers/Methods.html#includes-instance_method" title="Mocha::ParameterMatchers::Methods#includes (method)">Methods#includes</a></span>.</p>
 
   </div>
 </div>
@@ -120,9 +121,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:10 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

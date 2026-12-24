@@ -6,13 +6,13 @@
 <title>
   Module: Mocha::ObjectMethods
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::ObjectMethods";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -69,11 +71,6 @@
 
   
   
-  <dl>
-      <dt>Extended by:</dt>
-      <dd>IgnoringWarning</dd>
-  </dl>
-  
   
   
   
@@ -83,18 +80,16 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/object_methods.rb</dd>
+    <dd>lib/mocha/object_methods.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Methods added to all objects to allow mocking and stubbing on real (i.e. non-mock) objects.</p>
-
+    <p>Methods added to all objects to allow mocking and stubbing on real (i.e. non-mock) objects.</p>
 <p>Both <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> and <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span> return an <span class='object_link'><a href="Expectation.html" title="Mocha::Expectation (class)">Expectation</a></span> which can be further modified by methods on <span class='object_link'><a href="Expectation.html" title="Mocha::Expectation (class)">Expectation</a></span>.</p>
-
 
   </div>
 </div>
@@ -133,9 +128,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Adds an expectation that the specified method must be called exactly once with any parameters.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Adds an expectation that the specified method must be called exactly once with any parameters.</p></div></span>
   
 </li>
 
@@ -157,9 +150,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Adds an expectation that the specified method may be called any number of times with any parameters.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Adds an expectation that the specified method may be called any number of times with any parameters.</p></div></span>
   
 </li>
 
@@ -181,18 +172,16 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Removes the specified stubbed methods (added by calls to <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> or <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span>) and all expectations associated with them.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Removes the specified stubbed methods (added by calls to <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> or <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span>) and all expectations associated with them.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
-  
 
   <div id="instance_method_details" class="method_details_list">
     <h2>Instance Method Details</h2>
@@ -213,11 +202,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Adds an expectation that the specified method must be called exactly once with any parameters.</p>
-
+    <p>Adds an expectation that the specified method must be called exactly once with any parameters.</p>
 <p>The original implementation of the method is replaced during the test and then restored at the end of the test. The temporary replacement method has the same visibility as the original method.</p>
-
 
   </div>
 </div>
@@ -227,18 +213,14 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Setting up an expectation on a non-mock object.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Setting up an expectation on a non-mock object.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_product'>product</span> <span class='op'>=</span> <span class='const'>Product</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
 <span class='id identifier rubyid_product'>product</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:save</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='kw'>true</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_assert_equal'>assert_equal</span> <span class='kw'>true</span><span class='comma'>,</span> <span class='id identifier rubyid_product'>product</span><span class='period'>.</span><span class='id identifier rubyid_save'>save</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Setting up multiple expectations on a non-mock object.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Setting up multiple expectations on a non-mock object.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_product'>product</span> <span class='op'>=</span> <span class='const'>Product</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
 <span class='id identifier rubyid_product'>product</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='label'>valid?:</span> <span class='kw'>true</span><span class='comma'>,</span> <span class='label'>save:</span> <span class='kw'>true</span><span class='rparen'>)</span>
@@ -277,9 +259,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of expected method</p>
-</div>
+        <div class='inline'><p>name of expected method</p></div>
       
     </li>
   
@@ -312,9 +292,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected method name symbols as keys and corresponding return values as values - these expectations are setup as if <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>expected method name symbols as keys and corresponding return values as values - these expectations are setup as if <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -337,9 +315,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>last-built expectation which can be further modified by methods on <span class='object_link'><a href="Expectation.html" title="Mocha::Expectation (class)">Expectation</a></span>.</p>
-</div>
+        <div class='inline'><p>last-built expectation which can be further modified by methods on <span class='object_link'><a href="Expectation.html" title="Mocha::Expectation (class)">Expectation</a></span>.</p></div>
       
     </li>
   
@@ -355,9 +331,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if attempting to stub method which is not allowed.</p>
-</div>
+        <div class='inline'><p>if attempting to stub method which is not allowed.</p></div>
       
     </li>
   
@@ -376,29 +350,29 @@
       <pre class="lines">
 
 
+71
+72
+73
+74
+75
+76
+77
+78
+79
+80
+81
+82
+83
+84
 85
 86
 87
 88
 89
-90
-91
-92
-93
-94
-95
-96
-97
-98
-99
-100
-101
-102
-103
-104</pre>
+90</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/object_methods.rb', line 85</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/object_methods.rb', line 71</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='id identifier rubyid_expected_methods_vs_return_values'>expected_methods_vs_return_values</span><span class='rparen'>)</span>
   <span class='kw'>if</span> <span class='id identifier rubyid_expected_methods_vs_return_values'>expected_methods_vs_return_values</span><span class='period'>.</span><span class='id identifier rubyid_to_s'>to_s</span> <span class='op'>=~</span> <span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>the[^a-z]*spanish[^a-z]*inquisition</span><span class='regexp_end'>/i</span></span>
@@ -415,7 +389,7 @@
     <span class='id identifier rubyid_mockery'>mockery</span><span class='period'>.</span><span class='id identifier rubyid_on_stubbing'>on_stubbing</span><span class='lparen'>(</span><span class='kw'>self</span><span class='comma'>,</span> <span class='id identifier rubyid_method_name'>method_name</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_method'>method</span> <span class='op'>=</span> <span class='id identifier rubyid_stubba_method'>stubba_method</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_stubba_object'>stubba_object</span><span class='comma'>,</span> <span class='id identifier rubyid_method_name'>method_name</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_mockery'>mockery</span><span class='period'>.</span><span class='id identifier rubyid_stubba'>stubba</span><span class='period'>.</span><span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='id identifier rubyid_method'>method</span><span class='rparen'>)</span>
-    <span class='id identifier rubyid_expectation'>expectation</span> <span class='op'>=</span> <span class='id identifier rubyid_mocha'>mocha</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='id identifier rubyid_method_name'>method_name</span><span class='comma'>,</span> <span class='id identifier rubyid_caller'>caller</span><span class='rparen'>)</span>
+    <span class='id identifier rubyid_expectation'>expectation</span> <span class='op'>=</span> <span class='id identifier rubyid_mocha'>mocha</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='id identifier rubyid_method_name'>method_name</span><span class='comma'>,</span> <span class='id identifier rubyid_caller_locations'>caller_locations</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_expectation'>expectation</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='id identifier rubyid_args'>args</span><span class='period'>.</span><span class='id identifier rubyid_shift'>shift</span><span class='rparen'>)</span> <span class='kw'>unless</span> <span class='id identifier rubyid_args'>args</span><span class='period'>.</span><span class='id identifier rubyid_empty?'>empty?</span>
   <span class='kw'>end</span>
   <span class='id identifier rubyid_expectation'>expectation</span>
@@ -440,11 +414,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Adds an expectation that the specified method may be called any number of times with any parameters.</p>
-
+    <p>Adds an expectation that the specified method may be called any number of times with any parameters.</p>
 <p>The original implementation of the method is replaced during the test and then restored at the end of the test. The temporary replacement method has the same visibility as the original method.</p>
-
 
   </div>
 </div>
@@ -454,18 +425,14 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Setting up a stubbed methods on a non-mock object.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Setting up a stubbed methods on a non-mock object.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_product'>product</span> <span class='op'>=</span> <span class='const'>Product</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
 <span class='id identifier rubyid_product'>product</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:save</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='kw'>true</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_assert_equal'>assert_equal</span> <span class='kw'>true</span><span class='comma'>,</span> <span class='id identifier rubyid_product'>product</span><span class='period'>.</span><span class='id identifier rubyid_save'>save</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Setting up multiple stubbed methods on a non-mock object.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Setting up multiple stubbed methods on a non-mock object.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_product'>product</span> <span class='op'>=</span> <span class='const'>Product</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
 <span class='id identifier rubyid_product'>product</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='label'>valid?:</span> <span class='kw'>true</span><span class='comma'>,</span> <span class='label'>save:</span> <span class='kw'>true</span><span class='rparen'>)</span>
@@ -504,9 +471,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of stubbed method</p>
-</div>
+        <div class='inline'><p>name of stubbed method</p></div>
       
     </li>
   
@@ -539,9 +504,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -564,9 +527,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>last-built expectation which can be further modified by methods on <span class='object_link'><a href="Expectation.html" title="Mocha::Expectation (class)">Expectation</a></span>.</p>
-</div>
+        <div class='inline'><p>last-built expectation which can be further modified by methods on <span class='object_link'><a href="Expectation.html" title="Mocha::Expectation (class)">Expectation</a></span>.</p></div>
       
     </li>
   
@@ -582,9 +543,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if attempting to stub method which is not allowed.</p>
-</div>
+        <div class='inline'><p>if attempting to stub method which is not allowed.</p></div>
       
     </li>
   
@@ -603,26 +562,26 @@
       <pre class="lines">
 
 
+120
+121
+122
+123
+124
+125
+126
+127
+128
+129
+130
+131
+132
+133
 134
 135
-136
-137
-138
-139
-140
-141
-142
-143
-144
-145
-146
-147
-148
-149
-150</pre>
+136</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/object_methods.rb', line 134</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/object_methods.rb', line 120</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='id identifier rubyid_stubbed_methods_vs_return_values'>stubbed_methods_vs_return_values</span><span class='rparen'>)</span>
   <span class='kw'>if</span> <span class='id identifier rubyid_frozen?'>frozen?</span>
@@ -636,7 +595,7 @@
     <span class='id identifier rubyid_mockery'>mockery</span><span class='period'>.</span><span class='id identifier rubyid_on_stubbing'>on_stubbing</span><span class='lparen'>(</span><span class='kw'>self</span><span class='comma'>,</span> <span class='id identifier rubyid_method_name'>method_name</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_method'>method</span> <span class='op'>=</span> <span class='id identifier rubyid_stubba_method'>stubba_method</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span><span class='lparen'>(</span><span class='id identifier rubyid_stubba_object'>stubba_object</span><span class='comma'>,</span> <span class='id identifier rubyid_method_name'>method_name</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_mockery'>mockery</span><span class='period'>.</span><span class='id identifier rubyid_stubba'>stubba</span><span class='period'>.</span><span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='id identifier rubyid_method'>method</span><span class='rparen'>)</span>
-    <span class='id identifier rubyid_expectation'>expectation</span> <span class='op'>=</span> <span class='id identifier rubyid_mocha'>mocha</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='id identifier rubyid_method_name'>method_name</span><span class='comma'>,</span> <span class='id identifier rubyid_caller'>caller</span><span class='rparen'>)</span>
+    <span class='id identifier rubyid_expectation'>expectation</span> <span class='op'>=</span> <span class='id identifier rubyid_mocha'>mocha</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='id identifier rubyid_method_name'>method_name</span><span class='comma'>,</span> <span class='id identifier rubyid_caller_locations'>caller_locations</span><span class='rparen'>)</span>
     <span class='id identifier rubyid_expectation'>expectation</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='id identifier rubyid_args'>args</span><span class='period'>.</span><span class='id identifier rubyid_shift'>shift</span><span class='rparen'>)</span> <span class='kw'>unless</span> <span class='id identifier rubyid_args'>args</span><span class='period'>.</span><span class='id identifier rubyid_empty?'>empty?</span>
   <span class='kw'>end</span>
   <span class='id identifier rubyid_expectation'>expectation</span>
@@ -657,13 +616,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Removes the specified stubbed methods (added by calls to <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> or <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span>) and all expectations associated with them.</p>
-
-<p>Restores the original behaviour of the methods before they were stubbed. This is normally done automatically at the end of each test, but in some circumstances you may want to do it <strong>before</strong> the end of the test.</p>
-
+    <p>Removes the specified stubbed methods (added by calls to <span class='object_link'><a href="#expects-instance_method" title="Mocha::ObjectMethods#expects (method)">#expects</a></span> or <span class='object_link'><a href="#stubs-instance_method" title="Mocha::ObjectMethods#stubs (method)">#stubs</a></span>) and all expectations associated with them.</p>
+<p>Restores the original behaviour of the methods before they were stubbed. This is normally done automatically at the end of each test, but in some circumstances you may want to do it <em>before</em> the end of the test.</p>
 <p>WARNING: If you <span class='object_link'><a href="#unstub-instance_method" title="Mocha::ObjectMethods#unstub (method)">#unstub</a></span> a method which still has unsatisfied expectations, you may be removing the only way those expectations can be satisfied. Use <span class='object_link'><a href="#unstub-instance_method" title="Mocha::ObjectMethods#unstub (method)">#unstub</a></span> with care.</p>
-
 
   </div>
 </div>
@@ -673,9 +628,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Stubbing and unstubbing a method on a real (non-mock) object.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Stubbing and unstubbing a method on a real (non-mock) object.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_multiplier'>multiplier</span> <span class='op'>=</span> <span class='const'>Multiplier</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
 <span class='id identifier rubyid_multiplier'>multiplier</span><span class='period'>.</span><span class='id identifier rubyid_double'>double</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span> <span class='comment'># =&gt; 4
@@ -685,9 +638,7 @@
 </span><span class='id identifier rubyid_multiplier'>multiplier</span><span class='period'>.</span><span class='id identifier rubyid_double'>double</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span> <span class='comment'># =&gt; 4</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Unstubbing multiple methods on a real (non-mock) object.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Unstubbing multiple methods on a real (non-mock) object.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_multiplier'>multiplier</span><span class='period'>.</span><span class='id identifier rubyid_unstub'>unstub</span><span class='lparen'>(</span><span class='symbol'>:double</span><span class='comma'>,</span> <span class='symbol'>:triple</span><span class='rparen'>)</span>
 
@@ -710,9 +661,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>names of methods to unstub.</p>
-</div>
+        <div class='inline'><p>names of methods to unstub.</p></div>
       
     </li>
   
@@ -725,16 +674,16 @@
       <pre class="lines">
 
 
-175
-176
-177
-178
-179
-180
-181</pre>
+161
+162
+163
+164
+165
+166
+167</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/object_methods.rb', line 175</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/object_methods.rb', line 161</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_unstub'>unstub</span><span class='lparen'>(</span><span class='op'>*</span><span class='id identifier rubyid_method_names'>method_names</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_mockery'>mockery</span> <span class='op'>=</span> <span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='op'>::</span><span class='const'>Mockery</span><span class='period'>.</span><span class='id identifier rubyid_instance'>instance</span>
@@ -753,9 +702,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:10 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

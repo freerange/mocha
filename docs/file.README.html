@@ -6,13 +6,13 @@
 <title>
   File: README
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="css/style.css" type="text/css" />
+  <link rel="stylesheet" href="css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="css/common.css" type="text/css" />
+  <link rel="stylesheet" href="css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "README";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="file_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -57,54 +59,37 @@
         <div class="clear"></div>
       </div>
 
-      <div id="content"><div id='filecontents'><h2 id="mocha">Mocha <a href="https://app.circleci.com/pipelines/github/freerange/mocha"><img src="https://circleci.com/gh/freerange/mocha.svg?style=shield" alt="CircleCI status of freerange/mocha"></a> <a href="http://badge.fury.io/rb/mocha"><img src="https://badge.fury.io/rb/mocha.svg" alt="Gem Version"></a></h2>
-
-<h3 id="description">Description</h3>
-
+      <div id="content"><div id='filecontents'><h2 id="Mocha____CircleCI_status_of_freerange_mocha__https___circleci_com_gh_freerange_mocha_svg_style_shield___https___app_circleci_com_pipelines_github_freerange_mocha_____Gem_Version__https___badge_fury_io_rb_mocha_svg___http___badge_fury_io_rb_mocha_">Mocha <a href="https://app.circleci.com/pipelines/github/freerange/mocha"><img src="https://circleci.com/gh/freerange/mocha.svg?style=shield" alt="CircleCI status of freerange/mocha" /></a> <a href="http://badge.fury.io/rb/mocha"><img src="https://badge.fury.io/rb/mocha.svg" alt="Gem Version" /></a></h2>
+<h3 id="Description">Description</h3>
 <ul>
 <li>A Ruby library for <a href="http://xunitpatterns.com/Mock%20Object.html">mocking</a> and <a href="http://xunitpatterns.com/Test%20Stub.html">stubbing</a> - but deliberately not (yet) <a href="http://xunitpatterns.com/Fake%20Object.html">faking</a> or <a href="http://xunitpatterns.com/Test%20Spy.html">spying</a>.</li>
 <li>A unified, simple and readable syntax for both full &amp; partial mocking.</li>
 <li>Built-in support for Minitest and Test::Unit.</li>
 <li>Supported by many other test frameworks.</li>
 </ul>
-
-<h3 id="intended-usage">Intended Usage</h3>
-
+<h3 id="Intended_Usage">Intended Usage</h3>
 <p>Mocha is intended to be used in unit tests for the <a href="http://xunitpatterns.com/Mock%20Object.html">Mock Object</a> or <a href="http://xunitpatterns.com/Test%20Stub.html">Test Stub</a> types of <a href="http://xunitpatterns.com/Test%20Double.html">Test Double</a>, not the <a href="http://xunitpatterns.com/Fake%20Object.html">Fake Object</a> or <a href="http://xunitpatterns.com/Test%20Spy.html">Test Spy</a> types. Although it would be possible to extend Mocha to allow the implementation of fakes and spies, we have chosen to keep it focused on mocks and stubs.</p>
-
-<h3 id="installation">Installation</h3>
-
-<h4 id="gem">Gem</h4>
-
+<h3 id="Installation">Installation</h3>
+<h4 id="Gem">Gem</h4>
 <p>Install the latest version of the gem with the following command...</p>
-
 <pre class="code ruby"><code class="ruby">$ gem install mocha
 </code></pre>
-
 <p>Note: If you are intending to use Mocha with Test::Unit or Minitest, you should only setup Mocha <em>after</em> loading the relevant test library...</p>
-
-<h5 id="test-unit">Test::Unit</h5>
-
+<h5 id="Test__Unit">Test::Unit</h5>
 <pre class="code ruby"><code class="ruby"><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>rubygems</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_gem'>gem</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>test/unit</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/test_unit</span><span class='tstring_end'>&#39;</span></span>
 </code></pre>
-
-<h5 id="minitest">Minitest</h5>
-
+<h5 id="Minitest">Minitest</h5>
 <pre class="code ruby"><code class="ruby"><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>rubygems</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_gem'>gem</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>minitest/autorun</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/minitest</span><span class='tstring_end'>&#39;</span></span>
 </code></pre>
-
-<h4 id="bundler">Bundler</h4>
-
-<p>If you&#39;re using Bundler, include Mocha in the <code>Gemfile</code> and then setup Mocha later once you know the test library has been loaded...</p>
-
-<h5 id="test-unit">Test::Unit</h5>
-
+<h4 id="Bundler">Bundler</h4>
+<p>If you're using Bundler, include Mocha in the <code>Gemfile</code> and then setup Mocha later once you know the test library has been loaded...</p>
+<h5 id="Test__Unit">Test::Unit</h5>
 <pre class="code ruby"><code class="ruby"><span class='comment'># Gemfile
 </span><span class='id identifier rubyid_gem'>gem</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha</span><span class='tstring_end'>&#39;</span></span>
 
@@ -112,9 +97,7 @@
 </span><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>test/unit</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/test_unit</span><span class='tstring_end'>&#39;</span></span>
 </code></pre>
-
-<h5 id="minitest">Minitest</h5>
-
+<h5 id="Minitest">Minitest</h5>
 <pre class="code ruby"><code class="ruby"><span class='comment'># Gemfile
 </span><span class='id identifier rubyid_gem'>gem</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha</span><span class='tstring_end'>&#39;</span></span>
 
@@ -122,11 +105,8 @@
 </span><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>minitest/autorun</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/minitest</span><span class='tstring_end'>&#39;</span></span>
 </code></pre>
-
-<h5 id="rspec">RSpec</h5>
-
+<h5 id="RSpec">RSpec</h5>
 <p>RSpec includes a mocha adapter. Just tell RSpec you want to mock with <code>:mocha</code>:</p>
-
 <pre class="code ruby"><code class="ruby"><span class='comment'># Gemfile in Rails app
 </span><span class='id identifier rubyid_gem'>gem</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha</span><span class='tstring_end'>&#39;</span></span>
 
@@ -135,11 +115,8 @@
   <span class='id identifier rubyid_config'>config</span><span class='period'>.</span><span class='id identifier rubyid_mock_with'>mock_with</span> <span class='symbol'>:mocha</span>
 <span class='kw'>end</span>
 </code></pre>
-
 <p>Note: There is no need to use a require statement to setup Mocha; RSpec does this itself.</p>
-
-<h5 id="cucumber">Cucumber</h5>
-
+<h5 id="Cucumber">Cucumber</h5>
 <pre class="code ruby"><code class="ruby"><span class='comment'># In e.g. features/support/mocha.rb
 </span><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/api</span><span class='tstring_end'>&#39;</span></span>
 
@@ -155,36 +132,24 @@
   <span class='kw'>end</span>
 <span class='kw'>end</span>
 </code></pre>
-
-<h4 id="rails">Rails</h4>
-
-<p>If you&#39;re loading Mocha using Bundler within a Rails application, you should setup Mocha manually e.g. at the bottom of your <code>test_helper.rb</code>.</p>
-
-<h5 id="minitest">Minitest</h5>
-
+<h4 id="Rails">Rails</h4>
+<p>If you're loading Mocha using Bundler within a Rails application, you should setup Mocha manually e.g. at the bottom of your <code>test_helper.rb</code>.</p>
+<h5 id="Minitest">Minitest</h5>
 <p>Note that since Rails v4 (at least), <code>ActiveSupport::TestCase</code> has inherited from <code>Minitest::Test</code> or its earlier equivalents. Thus unless you are <em>explicitly</em> using Test::Unit, you are likely to be using Minitest.</p>
-
 <pre class="code ruby"><code class="ruby"><span class='comment'># Gemfile in Rails app
 </span><span class='id identifier rubyid_gem'>gem</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha</span><span class='tstring_end'>&#39;</span></span>
 
 <span class='comment'># At bottom of test_helper.rb (or at least after `require &#39;rails/test_help&#39;`)
 </span><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/minitest</span><span class='tstring_end'>&#39;</span></span>
 </code></pre>
-
-<h5 id="other-test-framework">Other Test Framework</h5>
-
+<h5 id="Other_Test_Framework">Other Test Framework</h5>
 <p>Follow the instructions for the relevant test framework in the <a href="#bundler">Bundler</a> section, but ensure that the relevant Mocha file (<code>mocha/minitest</code>, <code>mocha/test_unit</code>, or <code>mocha/api</code>) is required <strong>after</strong> the test framework has been loaded, e.g. at the bottom of <code>test_helper.rb</code> or <code>spec_helper.rb</code>, or at least after <code>rails/test_help</code> has been required.</p>
-
-<h4 id="known-issues">Known Issues</h4>
-
+<h4 id="Known_Issues">Known Issues</h4>
 <ul>
-<li>Prior to v1.15.0 (when support for Ruby v1.8 was dropped), stubbing an aliased class method where the original method is defined in a module that&#39;s used to <code>extend</code> the class doesn&#39;t work in Ruby v1.8. See <code>test/acceptance/stub_method_defined_on_module_and_aliased_test.rb</code> for an example of this behaviour.</li>
+<li>Prior to v1.15.0 (when support for Ruby v1.8 was dropped), stubbing an aliased class method where the original method is defined in a module that's used to <code>extend</code> the class doesn't work in Ruby v1.8. See <code>test/acceptance/stub_method_defined_on_module_and_aliased_test.rb</code> for an example of this behaviour.</li>
 </ul>
-
-<h3 id="usage">Usage</h3>
-
-<h4 id="quick-start">Quick Start</h4>
-
+<h3 id="Usage">Usage</h3>
+<h4 id="Quick_Start">Quick Start</h4>
 <pre class="code ruby"><code class="ruby"><span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>test/unit</span><span class='tstring_end'>&#39;</span></span>
 <span class='id identifier rubyid_require'>require</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>mocha/test_unit</span><span class='tstring_end'>&#39;</span></span>
 
@@ -227,9 +192,7 @@
   <span class='kw'>end</span>
 <span class='kw'>end</span>
 </code></pre>
-
-<h4 id="mock-objects">Mock Objects</h4>
-
+<h4 id="Mock_Objects">Mock Objects</h4>
 <pre class="code ruby"><code class="ruby"><span class='kw'>class</span> <span class='const'>Enterprise</span>
   <span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span><span class='lparen'>(</span><span class='id identifier rubyid_dilithium'>dilithium</span><span class='rparen'>)</span>
     <span class='ivar'>@dilithium</span> <span class='op'>=</span> <span class='id identifier rubyid_dilithium'>dilithium</span>
@@ -252,9 +215,7 @@
   <span class='kw'>end</span>
 <span class='kw'>end</span>
 </code></pre>
-
-<h4 id="partial-mocking">Partial Mocking</h4>
-
+<h4 id="Partial_Mocking">Partial Mocking</h4>
 <pre class="code ruby"><code class="ruby"><span class='kw'>class</span> <span class='const'>Order</span>
   <span class='id identifier rubyid_attr_accessor'>attr_accessor</span> <span class='symbol'>:shipped_on</span>
 
@@ -314,97 +275,78 @@
   <span class='kw'>end</span>
 <span class='kw'>end</span>
 </code></pre>
-
-<h3 id="thread-safety">Thread safety</h3>
-
+<h3 id="Thread_safety">Thread safety</h3>
 <p>Mocha currently <em>does not</em> attempt to be thread-safe.</p>
-
-<h4 id="can-i-test-multi-threaded-code-with-mocha">Can I test multi-threaded code with Mocha?</h4>
-
+<h4 id="Can_I_test_multi_threaded_code_with_Mocha_">Can I test multi-threaded code with Mocha?</h4>
 <p>The short answer is no. In multi-threaded code Mocha exceptions may be raised in a thread other than the one which is running the test and thus a Mocha exception may not be correctly intercepted by Mocha exception handling code.</p>
-
-<h4 id="can-i-run-my-tests-across-multiple-threads">Can I run my tests across multiple threads?</h4>
-
+<h4 id="Can_I_run_my_tests_across_multiple_threads_">Can I run my tests across multiple threads?</h4>
 <p>Maybe, but probably not. Partial mocking changes the state of objects in the <code>ObjectSpace</code> which is shared across all threads in the Ruby process and this access to what is effectively global state is not synchronized. So, for example, if two tests are running concurrently and one uses <code>#any_instance</code> to modify a class, both tests will see those changes immediately.</p>
-
-<h3 id="expectation-matching-invocation-order">Expectation matching / invocation order</h3>
-
+<h3 id="Expectation_matching___invocation_order">Expectation matching / invocation order</h3>
 <p>Stubs and expectations are basically the same thing. A stub is just an expectation of zero or more invocations. The <code>Expectation#stubs</code> method is syntactic sugar to make the intent of the test more explicit.</p>
-
 <p>When a method is invoked on a mock object, the mock object searches through its expectations from newest to oldest to find one that matches the invocation. After the invocation, the matching expectation might stop matching further invocations. If the expectation that matches the invocation has a cardinality of &quot;never&quot;, then an unexpected invocation error is reported.</p>
-
 <p>See the <a href="https://mocha.jamesmead.org/Mocha/Mock.html">documentation</a> for <code>Mocha::Mock</code> for further details.</p>
-
-<h3 id="configuration">Configuration</h3>
-
+<h3 id="Configuration">Configuration</h3>
 <p>If you want, Mocha can generate a warning or raise an exception when:</p>
-
 <ul>
 <li>stubbing a method unnecessarily</li>
 <li>stubbing method on a non-mock object</li>
 <li>stubbing a non-existent method</li>
 <li>stubbing a non-public method</li>
 </ul>
-
 <p>See the <a href="https://mocha.jamesmead.org/Mocha/Configuration.html">documentation</a> for <code>Mocha::Configuration</code> for further details.</p>
-
-<h3 id="debugging">Debugging</h3>
-
+<h3 id="Debugging">Debugging</h3>
 <p>Mocha provides some extra output to help with debugging when the standard Ruby debug option (<code>-d</code>) is set.</p>
-
-<h3 id="semantic-versioning">Semantic versioning</h3>
-
+<h3 id="Semantic_versioning">Semantic versioning</h3>
 <ul>
 <li>Every effort is made to comply with <a href="https://semver.org/">semantic versioning</a>.</li>
 <li>However, this only applies to the behaviour documented in the public API.</li>
 <li>The documented public API does <em>not</em> include the content or format of messsages displayed to the user, e.g. assertion failure messages.</li>
 </ul>
-
-<h3 id="useful-links">Useful Links</h3>
-
+<h3 id="Useful_Links">Useful Links</h3>
 <ul>
 <li><a href="https://mocha.jamesmead.org">Official Documentation</a></li>
 <li><a href="http://github.com/freerange/mocha">Source Code</a></li>
 <li><a href="http://groups.google.com/group/mocha-developer">Mailing List</a></li>
-<li><a href="http://jamesmead.org/blog/">James Mead&#39;s Blog</a></li>
+<li><a href="http://jamesmead.org/blog/">James Mead's Blog</a></li>
 <li><a href="http://jamesmead.org/talks/2007-07-09-introduction-to-mock-objects-in-ruby-at-lrug/">An Introduction To Mock Objects In Ruby</a></li>
-<li><a href="http://martinfowler.com/articles/mocksArentStubs.html">Mocks Aren&#39;t Stubs</a></li>
+<li><a href="http://martinfowler.com/articles/mocksArentStubs.html">Mocks Aren't Stubs</a></li>
 <li><a href="http://www.growing-object-oriented-software.com/">Growing Object-Oriented Software Guided By Tests</a></li>
 <li><a href="http://www.jmock.org/oopsla2004.pdf">Mock Roles Not Objects</a></li>
 <li><a href="http://www.jmock.org/">jMock</a></li>
 </ul>
-
-<h3 id="contributors">Contributors</h3>
-
+<h3 id="Contributors">Contributors</h3>
 <p>See this <a href="https://github.com/freerange/mocha/graphs/contributors">list of contributors</a>.</p>
-
-<h3 id="releasing-a-new-version">Releasing a new version</h3>
-
+<h3 id="Releasing_a_new_version">Releasing a new version</h3>
 <ul>
-<li>Update the RELEASE.md file with a summary of changes</li>
-<li>Bump the version in <code>lib/mocha/version.rb</code></li>
-<li>Commit &amp; push to GitHub</li>
-<li><p>Check CircleCI build is passing - <a href="https://app.circleci.com/pipelines/github/freerange/mocha">https://app.circleci.com/pipelines/github/freerange/mocha</a></p></li>
-<li><p>Generate documentation:</p></li>
+<li>
+<p>Update the RELEASE.md file with a summary of changes</p>
+</li>
+<li>
+<p>Bump the version in <code>lib/mocha/version.rb</code></p>
+</li>
+<li>
+<p>Commit &amp; push to GitHub</p>
+</li>
+<li>
+<p>Check CircleCI build is passing - <a href="https://app.circleci.com/pipelines/github/freerange/mocha">https://app.circleci.com/pipelines/github/freerange/mocha</a></p>
+</li>
+<li>
+<p>Generate documentation:</p>
+</li>
 </ul>
-
 <pre class="code bash"><code class="bash">$ MOCHA_GENERATE_DOCS=true bundle install
 
 $ MOCHA_GENERATE_DOCS=true bundle exec rake docs
 </code></pre>
-
 <ul>
 <li>Commit documentation &amp; push to GitHub</li>
 <li>Sign in to rubygems.org and find API key - <a href="https://rubygems.org/profile/edit">https://rubygems.org/profile/edit</a></li>
 </ul>
-
 <pre class="code bash"><code class="bash">$ curl -u &lt;email-address&gt; -H &#39;OTP:&lt;one-time-password&gt;&#39; https://rubygems.org/api/v1/api_key.yaml &gt; ~/.gem/credentials; chmod 0600 ~/.gem/credentials
 </code></pre>
-
 <ul>
 <li>Release gem to Rubygems:</li>
 </ul>
-
 <pre class="code bash"><code class="bash">$ bundle exec rake release
 [runs tests]
 mocha 1.2.0 built to pkg/mocha-1.2.0.gem.
@@ -412,22 +354,16 @@ Tagged v1.2.0.
 Pushed git commits and tags.
 Pushed mocha 1.2.0 to rubygems.org.
 </code></pre>
-
-<h3 id="history">History</h3>
-
-<p>Mocha was initially harvested from projects at <a href="http://www.reevoo.com/">Reevoo</a>. It&#39;s syntax is heavily based on that of <a href="http://www.jmock.org">jMock</a>.</p>
-
-<h3 id="license">License</h3>
-
-<p>&copy; Copyright James Mead 2006</p>
-
-<p>You may use, copy and redistribute this library under the same terms as <a href="https://www.ruby-lang.org/en/about/license.txt">Ruby itself</a> or under the <a href="https://mit-license.org/">MIT license</a>.</p>
-</div></div>
+<h3 id="History">History</h3>
+<p>Mocha was initially harvested from projects at <a href="http://www.reevoo.com/">Reevoo</a>. It's syntax is heavily based on that of <a href="http://www.jmock.org">jMock</a>.</p>
+<h3 id="License">License</h3>
+<p>© Copyright James Mead 2006</p>
+<p>You may use, copy and redistribute this library under the same terms as <a href="https://www.ruby-lang.org/en/about/license.txt">Ruby itself</a> or under the <a href="https://mit-license.org/">MIT license</a>.</p></div></div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:24 2026 by
+  Generated on Thu Dec 24 16:56:10 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

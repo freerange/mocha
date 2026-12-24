@@ -6,13 +6,13 @@
 <title>
   Module: Mocha::ParameterMatchers::Methods
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::ParameterMatchers::Methods";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -83,8 +85,9 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/parameter_matchers.rb<span class="defines">,<br />
-  lib/mocha/parameter_matchers/not.rb,<br /> lib/mocha/parameter_matchers/is_a.rb,<br /> lib/mocha/parameter_matchers/all_of.rb,<br /> lib/mocha/parameter_matchers/any_of.rb,<br /> lib/mocha/parameter_matchers/equals.rb,<br /> lib/mocha/parameter_matchers/has_key.rb,<br /> lib/mocha/parameter_matchers/kind_of.rb,<br /> lib/mocha/parameter_matchers/anything.rb,<br /> lib/mocha/parameter_matchers/has_keys.rb,<br /> lib/mocha/parameter_matchers/includes.rb,<br /> lib/mocha/parameter_matchers/has_entry.rb,<br /> lib/mocha/parameter_matchers/has_value.rb,<br /> lib/mocha/parameter_matchers/optionally.rb,<br /> lib/mocha/parameter_matchers/has_entries.rb,<br /> lib/mocha/parameter_matchers/instance_of.rb,<br /> lib/mocha/parameter_matchers/responds_with.rb,<br /> lib/mocha/parameter_matchers/any_parameters.rb,<br /> lib/mocha/parameter_matchers/equivalent_uri.rb,<br /> lib/mocha/parameter_matchers/regexp_matches.rb,<br /> lib/mocha/parameter_matchers/yaml_equivalent.rb</span>
+    <dd>lib/mocha/parameter_matchers.rb<span class="defines">,<br>
+  lib/mocha/parameter_matchers/not.rb,<br> lib/mocha/parameter_matchers/is_a.rb,<br> lib/mocha/parameter_matchers/all_of.rb,<br> lib/mocha/parameter_matchers/any_of.rb,<br> lib/mocha/parameter_matchers/equals.rb,<br> lib/mocha/parameter_matchers/has_key.rb,<br> lib/mocha/parameter_matchers/kind_of.rb,<br> lib/mocha/parameter_matchers/anything.rb,<br> lib/mocha/parameter_matchers/has_keys.rb,<br> lib/mocha/parameter_matchers/includes.rb,<br> lib/mocha/parameter_matchers/has_entry.rb,<br> lib/mocha/parameter_matchers/has_value.rb,<br> lib/mocha/parameter_matchers/optionally.rb,<br> lib/mocha/parameter_matchers/has_entries.rb,<br> lib/mocha/parameter_matchers/instance_of.rb,<br> lib/mocha/parameter_matchers/responds_with.rb,<br> lib/mocha/parameter_matchers/any_parameters.rb,<br> lib/mocha/parameter_matchers/equivalent_uri.rb,<br> lib/mocha/parameter_matchers/regexp_matches.rb,<br> lib/mocha/parameter_matchers/yaml_equivalent.rb</span>
+
 </dd>
   </dl>
   
@@ -92,9 +95,7 @@
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>These methods build instances of the <span class='object_link'><a href="../ParameterMatchers.html" title="Mocha::ParameterMatchers (module)">Mocha::ParameterMatchers</a></span> classes which are used with <span class='object_link'><a href="../Expectation.html#with-instance_method" title="Mocha::Expectation#with (method)">Expectation#with</a></span> to restrict the parameter values. Can be nested, e.g. see <span class='object_link'><a href="#all_of-instance_method" title="Mocha::ParameterMatchers::Methods#all_of (method)">#all_of</a></span> examples.</p>
-
+    <p>These methods build instances of the <span class='object_link'><a href="../ParameterMatchers.html" title="Mocha::ParameterMatchers (module)">Mocha::ParameterMatchers</a></span> classes which are used with <span class='object_link'><a href="../Expectation.html#with-instance_method" title="Mocha::Expectation#with (method)">Expectation#with</a></span> to restrict the parameter values. Can be nested, e.g. see <span class='object_link'><a href="#all_of-instance_method" title="Mocha::ParameterMatchers::Methods#all_of (method)">#all_of</a></span> examples.</p>
 
   </div>
 </div>
@@ -133,9 +134,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches if all <code>matchers</code> match.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches if all <code>matchers</code> match.</p></div></span>
   
 </li>
 
@@ -157,9 +156,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches if any <code>matchers</code> match.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches if any <code>matchers</code> match.</p></div></span>
   
 </li>
 
@@ -181,9 +178,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any parameters.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any parameters.</p></div></span>
   
 </li>
 
@@ -205,9 +200,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any object.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any object.</p></div></span>
   
 </li>
 
@@ -229,9 +222,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any <code>Object</code> equalling <code>value</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any <code>Object</code> equalling <code>value</code>.</p></div></span>
   
 </li>
 
@@ -253,9 +244,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches a URI without regard to the ordering of parameters in the query string.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches a URI without regard to the ordering of parameters in the query string.</p></div></span>
   
 </li>
 
@@ -277,9 +266,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches <code>Hash</code> containing all <code>entries</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches <code>Hash</code> containing all <code>entries</code>.</p></div></span>
   
 </li>
 
@@ -301,9 +288,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches <code>Hash</code> containing entry with <code>key</code> and <code>value</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches <code>Hash</code> containing entry with <code>key</code> and <code>value</code>.</p></div></span>
   
 </li>
 
@@ -325,9 +310,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches <code>Hash</code> containing <code>key</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches <code>Hash</code> containing <code>key</code>.</p></div></span>
   
 </li>
 
@@ -349,9 +332,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches <code>Hash</code> containing <code>keys</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches <code>Hash</code> containing <code>keys</code>.</p></div></span>
   
 </li>
 
@@ -373,9 +354,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches <code>Hash</code> containing <code>value</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches <code>Hash</code> containing <code>value</code>.</p></div></span>
   
 </li>
 
@@ -397,9 +376,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any object that responds with <code>true</code> to <tt>include?(item)</tt> for all items.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any object that responds with <code>true</code> to <code>include?(item)</code> for all items.</p></div></span>
   
 </li>
 
@@ -421,9 +398,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any object that is an instance of <code>klass</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any object that is an instance of <code>klass</code>.</p></div></span>
   
 </li>
 
@@ -445,9 +420,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any object that is a <code>klass</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any object that is a <code>klass</code>.</p></div></span>
   
 </li>
 
@@ -469,9 +442,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any <code>Object</code> that is a kind of <code>klass</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any <code>Object</code> that is a kind of <code>klass</code>.</p></div></span>
   
 </li>
 
@@ -493,9 +464,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches if <code>matcher</code> does <strong>not</strong> match.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches if <code>matcher</code> does <em>not</em> match.</p></div></span>
   
 </li>
 
@@ -517,9 +486,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches optional parameters if available.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches optional parameters if available.</p></div></span>
   
 </li>
 
@@ -541,9 +508,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any object that matches <code>regexp</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any object that matches <code>regexp</code>.</p></div></span>
   
 </li>
 
@@ -565,9 +530,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Parameter matcher.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Parameter matcher.</p></div></span>
   
 </li>
 
@@ -589,14 +552,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Matches any YAML that represents the specified <code>object</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Matches any YAML that represents the specified <code>object</code>.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -616,9 +578,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches if all <code>matchers</code> match.</p>
-
+    <p>Matches if all <code>matchers</code> match.</p>
 
   </div>
 </div>
@@ -628,9 +588,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>All parameter matchers match.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>All parameter matchers match.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_all_of'>all_of</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span><span class='comma'>,</span> <span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -638,9 +596,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>One of the parameter matchers does not match.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>One of the parameter matchers does not match.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_all_of'>all_of</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span><span class='comma'>,</span> <span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -661,9 +617,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matchers.</p>
-</div>
+        <div class='inline'><p>parameter matchers.</p></div>
       
     </li>
   
@@ -680,9 +634,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -727,9 +679,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches if any <code>matchers</code> match.</p>
-
+    <p>Matches if any <code>matchers</code> match.</p>
 
   </div>
 </div>
@@ -739,9 +689,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>One parameter matcher matches.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>One parameter matcher matches.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_any_of'>any_of</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -749,9 +697,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>The other parameter matcher matches.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>The other parameter matcher matches.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_any_of'>any_of</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -759,9 +705,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Neither parameter matcher matches.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Neither parameter matcher matches.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_any_of'>any_of</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -782,9 +726,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matchers.</p>
-</div>
+        <div class='inline'><p>parameter matchers.</p></div>
       
     </li>
   
@@ -801,9 +743,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -848,9 +788,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any parameters. This is used as the default for a newly built expectation.</p>
-
+    <p>Matches any parameters. This is used as the default for a newly built expectation.</p>
 
   </div>
 </div>
@@ -860,9 +798,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Any parameters will match.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Any parameters will match.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_any_parameters'>any_parameters</span><span class='rparen'>)</span>
@@ -887,9 +823,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -934,9 +868,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object.</p>
-
+    <p>Matches any object.</p>
 
   </div>
 </div>
@@ -946,9 +878,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Any object will match.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Any object will match.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_anything'>anything</span><span class='rparen'>)</span>
@@ -970,9 +900,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1017,9 +945,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any <code>Object</code> equalling <code>value</code>.</p>
-
+    <p>Matches any <code>Object</code> equalling <code>value</code>.</p>
 
   </div>
 </div>
@@ -1029,9 +955,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter equals expected parameter.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter equals expected parameter.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_equals'>equals</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1039,9 +963,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not equal expected parameter.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not equal expected parameter.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_equals'>equals</span><span class='lparen'>(</span><span class='int'>2</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1062,9 +984,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected value.</p>
-</div>
+        <div class='inline'><p>expected value.</p></div>
       
     </li>
   
@@ -1081,9 +1001,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1130,9 +1048,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches a URI without regard to the ordering of parameters in the query string.</p>
-
+    <p>Matches a URI without regard to the ordering of parameters in the query string.</p>
 
   </div>
 </div>
@@ -1142,9 +1058,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual URI is equivalent.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual URI is equivalent.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_equivalent_uri'>equivalent_uri</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>http://example.com/foo?a=1&amp;b=2</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1152,9 +1066,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual URI is not equivalent.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual URI is not equivalent.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_equivalent_uri'>equivalent_uri</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>http://example.com/foo?a=1&amp;b=2</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1175,9 +1087,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>URI to match.</p>
-</div>
+        <div class='inline'><p>URI to match.</p></div>
       
     </li>
   
@@ -1194,9 +1104,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1241,9 +1149,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches <code>Hash</code> containing all <code>entries</code>.</p>
-
+    <p>Matches <code>Hash</code> containing all <code>entries</code>.</p>
 
   </div>
 </div>
@@ -1253,9 +1159,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter contains all expected entries.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter contains all expected entries.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_entries'>has_entries</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>1</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_2</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>2</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1263,9 +1167,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not contain all expected entries.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not contain all expected entries.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_entries'>has_entries</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>1</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_2</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>2</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1286,9 +1188,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected <code>Hash</code> entries.</p>
-</div>
+        <div class='inline'><p>expected <code>Hash</code> entries.</p></div>
       
     </li>
   
@@ -1305,9 +1205,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1356,9 +1254,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches <code>Hash</code> containing entry with <code>key</code> and <code>value</code>.</p>
-
+    <p>Matches <code>Hash</code> containing entry with <code>key</code> and <code>value</code>.</p>
 
   </div>
 </div>
@@ -1368,9 +1264,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter contains expected entry supplied as key and value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter contains expected entry supplied as key and value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_entry'>has_entry</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1378,9 +1272,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter contains expected entry supplied as <code>Hash</code> entry.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter contains expected entry supplied as <code>Hash</code> entry.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_entry'>has_entry</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1388,9 +1280,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not contain expected entry supplied as key and value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not contain expected entry supplied as key and value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_entry'>has_entry</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1398,9 +1288,7 @@
 <span class='comment'># error raised, because method_1 was not called with Hash containing entry: &#39;key_1&#39; =&gt; 1</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not contain expected entry supplied as <code>Hash</code> entry.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not contain expected entry supplied as <code>Hash</code> entry.</p></div></h5>
       
       <pre class="example code"><code>
 <span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
@@ -1436,9 +1324,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>key for entry.</p>
-</div>
+        <div class='inline'><p>key for entry.</p></div>
       
     </li>
   
@@ -1452,9 +1338,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>value for entry.</p>
-</div>
+        <div class='inline'><p>value for entry.</p></div>
       
     </li>
   
@@ -1487,9 +1371,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p><code>Hash</code> with single entry.</p>
-</div>
+        <div class='inline'><p><code>Hash</code> with single entry.</p></div>
       
     </li>
   
@@ -1506,9 +1388,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if <code>single_entry_hash</code> does not contain exactly one entry.</p>
-</div>
+        <div class='inline'><p>if <code>single_entry_hash</code> does not contain exactly one entry.</p></div>
       
     </li>
   
@@ -1530,9 +1410,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1597,9 +1475,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches <code>Hash</code> containing <code>key</code>.</p>
-
+    <p>Matches <code>Hash</code> containing <code>key</code>.</p>
 
   </div>
 </div>
@@ -1609,9 +1485,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter contains entry with expected key.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter contains entry with expected key.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_key'>has_key</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1619,9 +1493,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not contain entry with expected key.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not contain entry with expected key.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_key'>has_key</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>key_1</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1642,9 +1514,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected key.</p>
-</div>
+        <div class='inline'><p>expected key.</p></div>
       
     </li>
   
@@ -1661,9 +1531,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1708,9 +1576,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches <code>Hash</code> containing <code>keys</code>.</p>
-
+    <p>Matches <code>Hash</code> containing <code>keys</code>.</p>
 
   </div>
 </div>
@@ -1720,9 +1586,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter contains entry with expected keys.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter contains entry with expected keys.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_keys'>has_keys</span><span class='lparen'>(</span><span class='symbol'>:key_1</span><span class='comma'>,</span> <span class='symbol'>:key_2</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1730,9 +1594,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not contain all expected keys.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not contain all expected keys.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_keys'>has_keys</span><span class='lparen'>(</span><span class='symbol'>:key_1</span><span class='comma'>,</span> <span class='symbol'>:key_2</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1753,9 +1615,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected keys.</p>
-</div>
+        <div class='inline'><p>expected keys.</p></div>
       
     </li>
   
@@ -1772,9 +1632,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1819,9 +1677,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches <code>Hash</code> containing <code>value</code>.</p>
-
+    <p>Matches <code>Hash</code> containing <code>value</code>.</p>
 
   </div>
 </div>
@@ -1831,9 +1687,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter contains entry with expected value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter contains entry with expected value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_value'>has_value</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1841,9 +1695,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not contain entry with expected value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not contain entry with expected value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_has_value'>has_value</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1864,9 +1716,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected value.</p>
-</div>
+        <div class='inline'><p>expected value.</p></div>
       
     </li>
   
@@ -1883,9 +1733,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -1930,9 +1778,8 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object that responds with <code>true</code> to <tt>include?(item)</tt> for all items.</p>
-
+    <p>Matches any object that responds with <code>true</code> to <code>include?(item)</code>
+for all items.</p>
 
   </div>
 </div>
@@ -1942,9 +1789,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter includes all items.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter includes all items.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>foo</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>bar</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1952,17 +1797,13 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not include all items.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not include all items.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_method_1'>method_1</span><span class='lparen'>(</span><span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>foo</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>baz</span><span class='tstring_end'>&#39;</span></span><span class='rbracket'>]</span><span class='rparen'>)</span>
 <span class='comment'># error raised, because [&#39;foo&#39;, &#39;baz&#39;] does not include &#39;bar&#39;.</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter includes item which matches nested matcher.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter includes item which matches nested matcher.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='id identifier rubyid_has_key'>has_key</span><span class='lparen'>(</span><span class='symbol'>:key</span><span class='rparen'>)</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1970,17 +1811,13 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not include item matching nested matcher.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not include item matching nested matcher.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_method_1'>method_1</span><span class='lparen'>(</span><span class='lbracket'>[</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>foo</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>bar</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='lbrace'>{</span><span class='symbol'>:other_key</span> <span class='op'>=&gt;</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>baz</span><span class='tstring_end'>&#39;</span></span><span class='rbrace'>}</span><span class='rbracket'>]</span><span class='rparen'>)</span>
 <span class='comment'># error raised, because no element matches `has_key(:key)` matcher</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a String including substring.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a String including substring.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>bar</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -1988,17 +1825,13 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a String not including substring.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a String not including substring.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_method_1'>method_1</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>foobaz</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 <span class='comment'># error raised, because &#39;foobaz&#39; does not include &#39;bar&#39;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a Hash including the given key.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a Hash including the given key.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='symbol'>:bar</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2006,17 +1839,13 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a Hash without the given key.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a Hash without the given key.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_method_1'>method_1</span><span class='lparen'>(</span><span class='lbrace'>{</span><span class='label'>foo:</span> <span class='int'>1</span><span class='comma'>,</span> <span class='label'>baz:</span> <span class='int'>2</span><span class='rbrace'>}</span><span class='rparen'>)</span>
 <span class='comment'># error raised, because hash does not include key &#39;bar&#39;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a Hash with a key matching the given matcher.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a Hash with a key matching the given matcher.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='id identifier rubyid_regexp_matches'>regexp_matches</span><span class='lparen'>(</span><span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>ar</span><span class='regexp_end'>/</span></span><span class='rparen'>)</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2024,9 +1853,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a Hash no key matching the given matcher.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a Hash no key matching the given matcher.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_method_1'>method_1</span><span class='lparen'>(</span><span class='lbrace'>{</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>foo</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>1</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>baz</span><span class='tstring_end'>&#39;</span></span> <span class='op'>=&gt;</span> <span class='int'>3</span><span class='rbrace'>}</span><span class='rparen'>)</span>
 <span class='comment'># error raised, because hash does not include a key matching /ar/</span></code></pre>
@@ -2045,9 +1872,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected items.</p>
-</div>
+        <div class='inline'><p>expected items.</p></div>
       
     </li>
   
@@ -2064,9 +1889,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2111,9 +1934,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object that is an instance of <code>klass</code></p>
-
+    <p>Matches any object that is an instance of <code>klass</code></p>
 
   </div>
 </div>
@@ -2123,9 +1944,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is an instance of <code>String</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is an instance of <code>String</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_instance_of'>instance_of</span><span class='lparen'>(</span><span class='const'>String</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2133,9 +1952,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is not an instance of <code>String</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is not an instance of <code>String</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_instance_of'>instance_of</span><span class='lparen'>(</span><span class='const'>String</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2156,9 +1973,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected class.</p>
-</div>
+        <div class='inline'><p>expected class.</p></div>
       
     </li>
   
@@ -2175,9 +1990,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2224,9 +2037,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object that is a <code>klass</code>.</p>
-
+    <p>Matches any object that is a <code>klass</code>.</p>
 
   </div>
 </div>
@@ -2236,9 +2047,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a <code>Integer</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a <code>Integer</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_is_a'>is_a</span><span class='lparen'>(</span><span class='const'>Integer</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2246,9 +2055,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is not a <code>Integer</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is not a <code>Integer</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_is_a'>is_a</span><span class='lparen'>(</span><span class='const'>Integer</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2269,9 +2076,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected class.</p>
-</div>
+        <div class='inline'><p>expected class.</p></div>
       
     </li>
   
@@ -2288,9 +2093,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2337,9 +2140,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any <code>Object</code> that is a kind of <code>klass</code>.</p>
-
+    <p>Matches any <code>Object</code> that is a kind of <code>klass</code>.</p>
 
   </div>
 </div>
@@ -2349,9 +2150,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is a kind of <code>Integer</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is a kind of <code>Integer</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_kind_of'>kind_of</span><span class='lparen'>(</span><span class='const'>Integer</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2359,9 +2158,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is not a kind of <code>Integer</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is not a kind of <code>Integer</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_kind_of'>kind_of</span><span class='lparen'>(</span><span class='const'>Integer</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2382,9 +2179,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected class.</p>
-</div>
+        <div class='inline'><p>expected class.</p></div>
       
     </li>
   
@@ -2401,9 +2196,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2450,9 +2243,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches if <code>matcher</code> does <strong>not</strong> match.</p>
-
+    <p>Matches if <code>matcher</code> does <em>not</em> match.</p>
 
   </div>
 </div>
@@ -2462,9 +2253,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not include the value <code>1</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not include the value <code>1</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='const'>Not</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2472,9 +2261,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does include the value <code>1</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does include the value <code>1</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='const'>Not</span><span class='lparen'>(</span><span class='id identifier rubyid_includes'>includes</span><span class='lparen'>(</span><span class='int'>1</span><span class='rparen'>)</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2495,9 +2282,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>matcher whose logic to invert.</p>
-</div>
+        <div class='inline'><p>matcher whose logic to invert.</p></div>
       
     </li>
   
@@ -2514,9 +2299,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2561,9 +2344,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches optional parameters if available.</p>
-
+    <p>Matches optional parameters if available.</p>
 
   </div>
 </div>
@@ -2573,9 +2354,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Only the two required parameters are supplied and they both match their expected value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Only the two required parameters are supplied and they both match their expected value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='id identifier rubyid_optionally'>optionally</span><span class='lparen'>(</span><span class='int'>3</span><span class='comma'>,</span> <span class='int'>4</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2583,9 +2362,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Both required parameters and one of the optional parameters are supplied and they all match their expected value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Both required parameters and one of the optional parameters are supplied and they all match their expected value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='id identifier rubyid_optionally'>optionally</span><span class='lparen'>(</span><span class='int'>3</span><span class='comma'>,</span> <span class='int'>4</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2593,9 +2370,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Both required parameters and both of the optional parameters are supplied and they all match their expected value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Both required parameters and both of the optional parameters are supplied and they all match their expected value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='id identifier rubyid_optionally'>optionally</span><span class='lparen'>(</span><span class='int'>3</span><span class='comma'>,</span> <span class='int'>4</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2603,9 +2378,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>One of the actual optional parameters does not match the expected value.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>One of the actual optional parameters does not match the expected value.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='id identifier rubyid_optionally'>optionally</span><span class='lparen'>(</span><span class='int'>3</span><span class='comma'>,</span> <span class='int'>4</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2626,9 +2399,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>matchers for optional parameters.</p>
-</div>
+        <div class='inline'><p>matchers for optional parameters.</p></div>
       
     </li>
   
@@ -2645,9 +2416,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2692,9 +2461,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object that matches <code>regexp</code>.</p>
-
+    <p>Matches any object that matches <code>regexp</code>.</p>
 
   </div>
 </div>
@@ -2704,9 +2471,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is matched by specified regular expression.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is matched by specified regular expression.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_regexp_matches'>regexp_matches</span><span class='lparen'>(</span><span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>e</span><span class='regexp_end'>/</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2714,9 +2479,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is not matched by specified regular expression.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is not matched by specified regular expression.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_regexp_matches'>regexp_matches</span><span class='lparen'>(</span><span class='tstring'><span class='regexp_beg'>/</span><span class='tstring_content'>a</span><span class='regexp_end'>/</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2738,9 +2501,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>regular expression to match.</p>
-</div>
+        <div class='inline'><p>regular expression to match.</p></div>
       
     </li>
   
@@ -2757,9 +2518,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -2808,9 +2567,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Returns parameter matcher.</p>
-
+    <p>Returns parameter matcher.</p>
 
   </div>
 </div>
@@ -2820,9 +2577,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter responds with “FOO” when :upcase is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter responds with &quot;FOO&quot; when :upcase is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_responds_with'>responds_with</span><span class='lparen'>(</span><span class='symbol'>:upcase</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>FOO</span><span class='tstring_end'>&quot;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2830,9 +2585,7 @@
 <span class='comment'># no error raised, because &quot;foo&quot;.upcase == &quot;FOO&quot;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter does not respond with “FOO” when :upcase is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter does not respond with &quot;FOO&quot; when :upcase is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_responds_with'>responds_with</span><span class='lparen'>(</span><span class='symbol'>:upcase</span><span class='comma'>,</span> <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>BAR</span><span class='tstring_end'>&quot;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2840,9 +2593,7 @@
 <span class='comment'># error raised, because &quot;foo&quot;.upcase != &quot;BAR&quot;</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter responds with “FOO” when :upcase is invoked and “oof” when :reverse is invoked.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter responds with &quot;FOO&quot; when :upcase is invoked and &quot;oof&quot; when :reverse is invoked.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_responds_with'>responds_with</span><span class='lparen'>(</span><span class='label'>upcase:</span> <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>FOO</span><span class='tstring_end'>&quot;</span></span><span class='comma'>,</span> <span class='label'>reverse:</span> <span class='tstring'><span class='tstring_beg'>&quot;</span><span class='tstring_content'>oof</span><span class='tstring_end'>&quot;</span></span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -2859,9 +2610,7 @@
         <span class="signature">#<strong>responds_with</strong>(message, result)  &#x21d2; <tt><span class='object_link'><a href="RespondsWith.html" title="Mocha::ParameterMatchers::RespondsWith (class)">RespondsWith</a></span></tt> </span>
         <div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object that responds to <code>message</code> with <code>result</code>. To put it another way, it tests the quack, not the duck.</p>
-
+    <p>Matches any object that responds to <code>message</code> with <code>result</code>. To put it another way, it tests the quack, not the duck.</p>
 
   </div>
 </div>
@@ -2879,9 +2628,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>method to invoke.</p>
-</div>
+        <div class='inline'><p>method to invoke.</p></div>
       
     </li>
   
@@ -2895,9 +2642,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected result of sending <code>message</code>.</p>
-</div>
+        <div class='inline'><p>expected result of sending <code>message</code>.</p></div>
       
     </li>
   
@@ -2912,9 +2657,7 @@
         <span class="signature">#<strong>responds_with</strong>(messages_vs_results)  &#x21d2; <tt><span class='object_link'><a href="RespondsWith.html" title="Mocha::ParameterMatchers::RespondsWith (class)">RespondsWith</a></span></tt> </span>
         <div class="docstring">
   <div class="discussion">
-    
-<p>Matches any object that responds to all the messages with the corresponding results as specified by <code>messages_vs_results</code>.</p>
-
+    <p>Matches any object that responds to all the messages with the corresponding results as specified by <code>messages_vs_results</code>.</p>
 
   </div>
 </div>
@@ -2932,9 +2675,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p><code>Hash</code> of messages vs results.</p>
-</div>
+        <div class='inline'><p><code>Hash</code> of messages vs results.</p></div>
       
     </li>
   
@@ -2951,9 +2692,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>if <code>messages_vs_results</code> does not contain at least one entry.</p>
-</div>
+        <div class='inline'><p>if <code>messages_vs_results</code> does not contain at least one entry.</p></div>
       
     </li>
   
@@ -2975,9 +2714,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -3052,9 +2789,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Matches any YAML that represents the specified <code>object</code></p>
-
+    <p>Matches any YAML that represents the specified <code>object</code></p>
 
   </div>
 </div>
@@ -3064,9 +2799,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is YAML equivalent of specified <code>object</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is YAML equivalent of specified <code>object</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_yaml_equivalent'>yaml_equivalent</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -3074,9 +2807,7 @@
 <span class='comment'># no error raised</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Actual parameter is not YAML equivalent of specified <code>object</code>.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Actual parameter is not YAML equivalent of specified <code>object</code>.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_object'>object</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='rparen'>)</span>
 <span class='id identifier rubyid_object'>object</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:method_1</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='id identifier rubyid_yaml_equivalent'>yaml_equivalent</span><span class='lparen'>(</span><span class='int'>1</span><span class='comma'>,</span> <span class='int'>2</span><span class='comma'>,</span> <span class='int'>3</span><span class='rparen'>)</span><span class='rparen'>)</span>
@@ -3097,9 +2828,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>object whose YAML to compare.</p>
-</div>
+        <div class='inline'><p>object whose YAML to compare.</p></div>
       
     </li>
   
@@ -3116,9 +2845,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>parameter matcher.</p>
-</div>
+        <div class='inline'><p>parameter matcher.</p></div>
       
     </li>
   
@@ -3157,9 +2884,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:10 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

@@ -6,13 +6,13 @@
 <title>
   Class: Mocha::StateMachine
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::StateMachine";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,16 +96,16 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/state_machine.rb</dd>
+    <dd>lib/mocha/state_machine.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>A state machine that is used to constrain the order of invocations. An invocation can be constrained to occur when a state <span class='object_link'><a href="#is-instance_method" title="Mocha::StateMachine#is (method)">#is</a></span>, or <span class='object_link'><a href="#is_not-instance_method" title="Mocha::StateMachine#is_not (method)">#is_not</a></span>, active.</p>
-
+    <p>A state machine that is used to constrain the order of invocations.
+An invocation can be constrained to occur when a state <span class='object_link'><a href="#is-instance_method" title="Mocha::StateMachine#is (method)">#is</a></span>, or <span class='object_link'><a href="#is_not-instance_method" title="Mocha::StateMachine#is_not (method)">#is_not</a></span>, active.</p>
 
   </div>
 </div>
@@ -152,9 +154,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> into the <code>next_state_name</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> into the <code>next_state_name</code>.</p></div></span>
   
 </li>
 
@@ -176,9 +176,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Provides mechanisms to (a) determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> is in a given state; or (b) to change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> into the given state.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Provides mechanisms to (a) determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> is in a given state; or (b) to change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> into the given state.</p></div></span>
   
 </li>
 
@@ -200,9 +198,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Provides a mechanism to determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> is <strong>not</strong> in the state specified by <code>unexpected_state_name</code> at some point in the future.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Provides a mechanism to determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> is <em>not</em> in the state specified by <code>unexpected_state_name</code> at some point in the future.</p></div></span>
   
 </li>
 
@@ -224,14 +220,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> into the state specified by <code>initial_state_name</code>.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">StateMachine</a></span> into the state specified by <code>initial_state_name</code>.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -251,9 +246,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the <code>next_state_name</code>.</p>
-
+    <p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the <code>next_state_name</code>.</p>
 
   </div>
 </div>
@@ -271,9 +264,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of new state</p>
-</div>
+        <div class='inline'><p>name of new state</p></div>
       
     </li>
   
@@ -316,9 +307,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Provides mechanisms to (a) determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in a given state; or (b) to change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the given state.</p>
-
+    <p>Provides mechanisms to (a) determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in a given state; or (b) to change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the given state.</p>
 
   </div>
 </div>
@@ -332,9 +321,7 @@
         <span class="signature">#<strong>is</strong>(expected_state_name)  &#x21d2; <tt><span class='object_link'><a href="StateMachine/StatePredicate.html" title="Mocha::StateMachine::StatePredicate (class)">StatePredicate</a></span></tt> </span>
         <div class="docstring">
   <div class="discussion">
-    
-<p>Provides a mechanism to determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in the state specified by <code>expected_state_name</code> at some point in the future</p>
-
+    <p>Provides a mechanism to determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in the state specified by <code>expected_state_name</code> at some point in the future</p>
 
   </div>
 </div>
@@ -352,9 +339,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of expected state.</p>
-</div>
+        <div class='inline'><p>name of expected state.</p></div>
       
     </li>
   
@@ -371,9 +356,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>state predicate which, when queried, will indicate whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in the state specified by <code>expected_state_name</code></p>
-</div>
+        <div class='inline'><p>state predicate which, when queried, will indicate whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in the state specified by <code>expected_state_name</code></p></div>
       
     </li>
   
@@ -387,9 +370,7 @@
         <span class="signature">#<strong>is</strong>(desired_state_name)  &#x21d2; <tt><span class='object_link'><a href="StateMachine/State.html" title="Mocha::StateMachine::State (class)">State</a></span></tt> </span>
         <div class="docstring">
   <div class="discussion">
-    
-<p>Provides a mechanism to change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the state specified by <code>desired_state_name</code> at some point in the future.</p>
-
+    <p>Provides a mechanism to change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the state specified by <code>desired_state_name</code> at some point in the future.</p>
 
   </div>
 </div>
@@ -407,9 +388,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of desired new state.</p>
-</div>
+        <div class='inline'><p>name of desired new state.</p></div>
       
     </li>
   
@@ -426,9 +405,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>state which, when activated, will change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the state with the specified <code>desired_state_name</code>.</p>
-</div>
+        <div class='inline'><p>state which, when activated, will change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the state with the specified <code>desired_state_name</code>.</p></div>
       
     </li>
   
@@ -451,9 +428,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of expected/desired state.</p>
-</div>
+        <div class='inline'><p>name of expected/desired state.</p></div>
       
     </li>
   
@@ -470,9 +445,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>(a) state predicate which, when queried, will indicate whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in the given state; or (b) state which, when activated, will change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the given state.</p>
-</div>
+        <div class='inline'><p>(a) state predicate which, when queried, will indicate whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is in the given state; or (b) state which, when activated, will change the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the given state.</p></div>
       
     </li>
   
@@ -510,9 +483,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Provides a mechanism to determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is <strong>not</strong> in the state specified by <code>unexpected_state_name</code> at some point in the future.</p>
-
+    <p>Provides a mechanism to determine whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is <em>not</em> in the state specified by <code>unexpected_state_name</code> at some point in the future.</p>
 
   </div>
 </div>
@@ -530,9 +501,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of unexpected state.</p>
-</div>
+        <div class='inline'><p>name of unexpected state.</p></div>
       
     </li>
   
@@ -549,9 +518,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>state predicate which, when queried, will indicate whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is <strong>not</strong> in the state specified by <code>unexpected_state_name</code>.</p>
-</div>
+        <div class='inline'><p>state predicate which, when queried, will indicate whether the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> is <em>not</em> in the state specified by <code>unexpected_state_name</code>.</p></div>
       
     </li>
   
@@ -589,9 +556,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the state specified by <code>initial_state_name</code>.</p>
-
+    <p>Put the <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> into the state specified by <code>initial_state_name</code>.</p>
 
   </div>
 </div>
@@ -609,9 +574,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of initial state</p>
-</div>
+        <div class='inline'><p>name of initial state</p></div>
       
     </li>
   
@@ -628,9 +591,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>state machine, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> methods to be chained.</p>
-</div>
+        <div class='inline'><p>state machine, thereby allowing invocations of other <span class='object_link'><a href="" title="Mocha::StateMachine (class)">Mocha::StateMachine</a></span> methods to be chained.</p></div>
       
     </li>
   
@@ -664,9 +625,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:11 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

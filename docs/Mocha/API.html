@@ -6,13 +6,13 @@
 <title>
   Module: Mocha::API
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::API";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -88,18 +90,21 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/api.rb</dd>
+    <dd>lib/mocha/api.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>Methods added to <code>Test::Unit::TestCase</code>, <code>Minitest::Unit::TestCase</code> or equivalent. The mock creation methods are <span class='object_link'><a href="#mock-instance_method" title="Mocha::API#mock (method)">#mock</a></span>, <span class='object_link'><a href="#stub-instance_method" title="Mocha::API#stub (method)">#stub</a></span> and <span class='object_link'><a href="#stub_everything-instance_method" title="Mocha::API#stub_everything (method)">#stub_everything</a></span>, all of which return a #<span class='object_link'><a href="Mock.html" title="Mocha::Mock (class)">Mock</a></span> which can be further modified by <span class='object_link'><a href="Mock.html#responds_like-instance_method" title="Mocha::Mock#responds_like (method)">Mock#responds_like</a></span> and <span class='object_link'><a href="Mock.html#responds_like_instance_of-instance_method" title="Mocha::Mock#responds_like_instance_of (method)">Mock#responds_like_instance_of</a></span> methods, both of which return a <span class='object_link'><a href="Mock.html" title="Mocha::Mock (class)">Mock</a></span>, too, and can therefore, be chained to the original creation methods.</p>
-
-<p><span class='object_link'><a href="Mock.html#responds_like-instance_method" title="Mocha::Mock#responds_like (method)">Mock#responds_like</a></span> and <span class='object_link'><a href="Mock.html#responds_like_instance_of-instance_method" title="Mocha::Mock#responds_like_instance_of (method)">Mock#responds_like_instance_of</a></span> force the mock to indicate what it is supposed to be mocking, thus making it a safer verifying mock. They check that the underlying <code>responder</code> will actually respond to the methods being stubbed, throwing a <code>NoMethodError</code> upon invocation otherwise.</p>
-
+    <p>Methods added to <code>Test::Unit::TestCase</code>, <code>Minitest::Unit::TestCase</code> or equivalent.
+The mock creation methods are <span class='object_link'><a href="#mock-instance_method" title="Mocha::API#mock (method)">#mock</a></span>, <span class='object_link'><a href="#stub-instance_method" title="Mocha::API#stub (method)">#stub</a></span> and <span class='object_link'><a href="#stub_everything-instance_method" title="Mocha::API#stub_everything (method)">#stub_everything</a></span>, all of which return a #<span class='object_link'><a href="Mock.html" title="Mocha::Mock (class)">Mock</a></span>
+which can be further modified by <span class='object_link'><a href="Mock.html#responds_like-instance_method" title="Mocha::Mock#responds_like (method)">Mock#responds_like</a></span> and <span class='object_link'><a href="Mock.html#responds_like_instance_of-instance_method" title="Mocha::Mock#responds_like_instance_of (method)">Mock#responds_like_instance_of</a></span> methods,
+both of which return a <span class='object_link'><a href="Mock.html" title="Mocha::Mock (class)">Mock</a></span>, too, and can therefore, be chained to the original creation methods.</p>
+<p><span class='object_link'><a href="Mock.html#responds_like-instance_method" title="Mocha::Mock#responds_like (method)">Mock#responds_like</a></span> and <span class='object_link'><a href="Mock.html#responds_like_instance_of-instance_method" title="Mocha::Mock#responds_like_instance_of (method)">Mock#responds_like_instance_of</a></span> force the mock to indicate what it is
+supposed to be mocking, thus making it a safer verifying mock. They check that the underlying <code>responder</code>
+will actually respond to the methods being stubbed, throwing a <code>NoMethodError</code> upon invocation otherwise.</p>
 
   </div>
 </div>
@@ -109,9 +114,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Verifying mock using <span class='object_link'><a href="Mock.html#responds_like_instance_of-instance_method" title="Mocha::Mock#responds_like_instance_of (method)">Mock#responds_like_instance_of</a></span></p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Verifying mock using <span class='object_link'><a href="Mock.html#responds_like_instance_of-instance_method" title="Mocha::Mock#responds_like_instance_of (method)">Mock#responds_like_instance_of</a></span></p></div></h5>
       
       <pre class="example code"><code><span class='kw'>class</span> <span class='const'>Sheep</span>
   <span class='kw'>def</span> <span class='id identifier rubyid_initialize'>initialize</span>
@@ -163,9 +166,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Builds a new mock object.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Builds a new mock object.</p></div></span>
   
 </li>
 
@@ -187,9 +188,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Builds a new sequence which can be used to constrain the order in which expectations can occur.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Builds a new sequence which can be used to constrain the order in which expectations can occur.</p></div></span>
   
 </li>
 
@@ -211,9 +210,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Builds a new state machine which can be used to constrain the order in which expectations can occur.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Builds a new state machine which can be used to constrain the order in which expectations can occur.</p></div></span>
   
 </li>
 
@@ -235,9 +232,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Builds a new mock object.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Builds a new mock object.</p></div></span>
   
 </li>
 
@@ -259,17 +254,17 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Builds a mock object that accepts calls to any method.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Builds a mock object that accepts calls to any method.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
+  
   
   
   
@@ -281,6 +276,7 @@
   <h3 class="inherited">Methods included from <span class='object_link'><a href="Hooks.html" title="Mocha::Hooks (module)">Hooks</a></span></h3>
   <p class="inherited"><span class='object_link'><a href="Hooks.html#mocha_setup-instance_method" title="Mocha::Hooks#mocha_setup (method)">#mocha_setup</a></span>, <span class='object_link'><a href="Hooks.html#mocha_teardown-instance_method" title="Mocha::Hooks#mocha_teardown (method)">#mocha_teardown</a></span>, <span class='object_link'><a href="Hooks.html#mocha_test_name-instance_method" title="Mocha::Hooks#mocha_test_name (method)">#mocha_test_name</a></span>, <span class='object_link'><a href="Hooks.html#mocha_verify-instance_method" title="Mocha::Hooks#mocha_verify (method)">#mocha_verify</a></span></p>
 
+  
   
   
   
@@ -314,9 +310,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Builds a new mock object</p>
-
+    <p>Builds a new mock object</p>
 
   </div>
 </div>
@@ -326,9 +320,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Using expected_methods_vs_return_values Hash to setup expectations.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Using expected_methods_vs_return_values Hash to setup expectations.</p></div></h5>
       
       <pre class="example code"><code><span class='kw'>def</span> <span class='id identifier rubyid_test_motor_starts_and_stops'>test_motor_starts_and_stops</span>
   <span class='id identifier rubyid_motor'>motor</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>motor</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>start:</span> <span class='kw'>true</span><span class='comma'>,</span> <span class='label'>stop:</span> <span class='kw'>true</span><span class='rparen'>)</span>
@@ -365,9 +357,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>identifies mock object in error messages.</p>
-</div>
+        <div class='inline'><p>identifies mock object in error messages.</p></div>
       
     </li>
   
@@ -402,9 +392,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected method name symbols as keys and corresponding return values as values - these expectations are setup as if <span class='object_link'><a href="Mock.html#expects-instance_method" title="Mocha::Mock#expects (method)">Mock#expects</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>expected method name symbols as keys and corresponding return values as values - these expectations are setup as if <span class='object_link'><a href="Mock.html#expects-instance_method" title="Mocha::Mock#expects (method)">Mock#expects</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -437,9 +425,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>identifies mock object in error messages.</p>
-</div>
+        <div class='inline'><p>identifies mock object in error messages.</p></div>
       
     </li>
   
@@ -455,9 +441,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>expected method name symbols as keys and corresponding return values as values - these expectations are setup as if <span class='object_link'><a href="Mock.html#expects-instance_method" title="Mocha::Mock#expects (method)">Mock#expects</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>expected method name symbols as keys and corresponding return values as values - these expectations are setup as if <span class='object_link'><a href="Mock.html#expects-instance_method" title="Mocha::Mock#expects (method)">Mock#expects</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -480,9 +464,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>a new mock object</p>
-</div>
+        <div class='inline'><p>a new mock object</p></div>
       
     </li>
   
@@ -528,11 +510,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Builds a new sequence which can be used to constrain the order in which expectations can occur.</p>
-
-<p>Specify that an expected invocation must occur within a named <span class='object_link'><a href="Sequence.html" title="Mocha::Sequence (class)">Sequence</a></span> by calling <span class='object_link'><a href="Expectation.html#in_sequence-instance_method" title="Mocha::Expectation#in_sequence (method)">Expectation#in_sequence</a></span> on each expectation or by passing a block within which all expectations should be constrained by the <span class='object_link'><a href="Sequence.html" title="Mocha::Sequence (class)">Sequence</a></span>.</p>
-
+    <p>Builds a new sequence which can be used to constrain the order in which expectations can occur.</p>
+<p>Specify that an expected invocation must occur within a named <span class='object_link'><a href="Sequence.html" title="Mocha::Sequence (class)">Sequence</a></span> by calling <span class='object_link'><a href="Expectation.html#in_sequence-instance_method" title="Mocha::Expectation#in_sequence (method)">Expectation#in_sequence</a></span>
+on each expectation or by passing a block within which all expectations should be constrained by the <span class='object_link'><a href="Sequence.html" title="Mocha::Sequence (class)">Sequence</a></span>.</p>
 
   </div>
 </div>
@@ -542,9 +522,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Ensure methods on egg are invoked in correct order.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Ensure methods on egg are invoked in correct order.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_breakfast'>breakfast</span> <span class='op'>=</span> <span class='id identifier rubyid_sequence'>sequence</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>breakfast</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 
@@ -554,9 +532,7 @@
 <span class='id identifier rubyid_egg'>egg</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:eat</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_in_sequence'>in_sequence</span><span class='lparen'>(</span><span class='id identifier rubyid_breakfast'>breakfast</span><span class='rparen'>)</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Ensure methods across multiple objects are invoked in correct order.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Ensure methods across multiple objects are invoked in correct order.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_sequence'>sequence</span> <span class='op'>=</span> <span class='id identifier rubyid_sequence'>sequence</span><span class='lparen'>(</span><span class='symbol'>:task_order</span><span class='rparen'>)</span>
 
@@ -570,9 +546,7 @@
 <span class='id identifier rubyid_task_two'>task_two</span><span class='period'>.</span><span class='id identifier rubyid_execute'>execute</span></code></pre>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Ensure methods on egg are invoked in the correct order using a block.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Ensure methods on egg are invoked in the correct order using a block.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_egg'>egg</span> <span class='op'>=</span> <span class='id identifier rubyid_mock'>mock</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>egg</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 <span class='id identifier rubyid_sequence'>sequence</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>breakfast</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span> <span class='kw'>do</span>
@@ -595,9 +569,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of sequence</p>
-</div>
+        <div class='inline'><p>name of sequence</p></div>
       
     </li>
   
@@ -614,9 +586,7 @@
       
       
         
-        <div class='inline'>
-<p>optional block within which expectations should be constrained by the sequence</p>
-</div>
+        <div class='inline'><p>optional block within which expectations should be constrained by the sequence</p></div>
       
     </li>
   
@@ -632,9 +602,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>a new sequence</p>
-</div>
+        <div class='inline'><p>a new sequence</p></div>
       
     </li>
   
@@ -693,17 +661,11 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Builds a new state machine which can be used to constrain the order in which expectations can occur.</p>
-
+    <p>Builds a new state machine which can be used to constrain the order in which expectations can occur.</p>
 <p>Specify the initial state of the state machine by using <span class='object_link'><a href="StateMachine.html#starts_as-instance_method" title="Mocha::StateMachine#starts_as (method)">StateMachine#starts_as</a></span>.</p>
-
 <p>Specify that an expected invocation should change the state of the state machine by using <span class='object_link'><a href="Expectation.html#then-instance_method" title="Mocha::Expectation#then (method)">Expectation#then</a></span>.</p>
-
 <p>Specify that an expected invocation should be constrained to occur within a particular <code>state</code> by using <span class='object_link'><a href="Expectation.html#when-instance_method" title="Mocha::Expectation#when (method)">Expectation#when</a></span>.</p>
-
 <p>A test can contain multiple state machines.</p>
-
 
   </div>
 </div>
@@ -713,9 +675,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Constrain expected invocations to occur in particular states.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Constrain expected invocations to occur in particular states.</p></div></h5>
       
       <pre class="example code"><code><span class='id identifier rubyid_power'>power</span> <span class='op'>=</span> <span class='id identifier rubyid_states'>states</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>power</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_starts_as'>starts_as</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>off</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
 
@@ -741,9 +701,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>name of state machine</p>
-</div>
+        <div class='inline'><p>name of state machine</p></div>
       
     </li>
   
@@ -760,9 +718,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>a new state machine</p>
-</div>
+        <div class='inline'><p>a new state machine</p></div>
       
     </li>
   
@@ -817,9 +773,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Builds a new mock object</p>
-
+    <p>Builds a new mock object</p>
 
   </div>
 </div>
@@ -829,9 +783,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Using stubbed_methods_vs_return_values Hash to setup stubbed methods.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Using stubbed_methods_vs_return_values Hash to setup stubbed methods.</p></div></h5>
       
       <pre class="example code"><code><span class='kw'>def</span> <span class='id identifier rubyid_test_motor_starts_and_stops'>test_motor_starts_and_stops</span>
   <span class='id identifier rubyid_motor'>motor</span> <span class='op'>=</span> <span class='id identifier rubyid_stub'>stub</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>motor</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>start:</span> <span class='kw'>true</span><span class='comma'>,</span> <span class='label'>stop:</span> <span class='kw'>true</span><span class='rparen'>)</span>
@@ -868,9 +820,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>identifies mock object in error messages.</p>
-</div>
+        <div class='inline'><p>identifies mock object in error messages.</p></div>
       
     </li>
   
@@ -905,9 +855,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -940,9 +888,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>identifies mock object in error messages.</p>
-</div>
+        <div class='inline'><p>identifies mock object in error messages.</p></div>
       
     </li>
   
@@ -958,9 +904,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -983,9 +927,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>a new mock object</p>
-</div>
+        <div class='inline'><p>a new mock object</p></div>
       
     </li>
   
@@ -1037,9 +979,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Builds a mock object that accepts calls to any method. By default it will return <code>nil</code> for any method call.</p>
-
+    <p>Builds a mock object that accepts calls to any method. By default it will return <code>nil</code> for any method call.</p>
 
   </div>
 </div>
@@ -1049,9 +989,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Ignore invocations of irrelevant methods.</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Ignore invocations of irrelevant methods.</p></div></h5>
       
       <pre class="example code"><code><span class='kw'>def</span> <span class='id identifier rubyid_test_motor_stops'>test_motor_stops</span>
   <span class='id identifier rubyid_motor'>motor</span> <span class='op'>=</span> <span class='id identifier rubyid_stub_everything'>stub_everything</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>motor</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>stop:</span> <span class='kw'>true</span><span class='rparen'>)</span>
@@ -1088,9 +1026,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>identifies mock object in error messages.</p>
-</div>
+        <div class='inline'><p>identifies mock object in error messages.</p></div>
       
     </li>
   
@@ -1125,9 +1061,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -1160,9 +1094,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>identifies mock object in error messages.</p>
-</div>
+        <div class='inline'><p>identifies mock object in error messages.</p></div>
       
     </li>
   
@@ -1178,9 +1110,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p>
-</div>
+        <div class='inline'><p>stubbed method name symbols as keys and corresponding return values as values - these stubbed methods are setup as if <span class='object_link'><a href="Mock.html#stubs-instance_method" title="Mocha::Mock#stubs (method)">Mock#stubs</a></span> were called multiple times.</p></div>
       
     </li>
   
@@ -1203,9 +1133,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>a new mock object</p>
-</div>
+        <div class='inline'><p>a new mock object</p></div>
       
     </li>
   
@@ -1247,9 +1175,9 @@
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:10 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>

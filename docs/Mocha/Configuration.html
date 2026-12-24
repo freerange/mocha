@@ -6,13 +6,13 @@
 <title>
   Class: Mocha::Configuration
   
-    &mdash; Mocha 3.1.0
+    &mdash; Mocha 4.0.0
   
 </title>
 
-  <link rel="stylesheet" href="../css/style.css" type="text/css" />
+  <link rel="stylesheet" href="../css/style.css" type="text/css">
 
-  <link rel="stylesheet" href="../css/common.css" type="text/css" />
+  <link rel="stylesheet" href="../css/common.css" type="text/css">
 
 <script type="text/javascript">
   pathId = "Mocha::Configuration";
@@ -27,6 +27,8 @@
 
   </head>
   <body>
+    <div id="main_progress" aria-hidden="true"></div>
+
     <div class="nav_wrap">
       <iframe id="nav" src="../class_list.html?1"></iframe>
       <div id="resizer"></div>
@@ -94,18 +96,16 @@
   
   <dl>
     <dt>Defined in:</dt>
-    <dd>lib/mocha/configuration.rb</dd>
+    <dd>lib/mocha/configuration.rb
+</dd>
   </dl>
   
 </div>
 
 <h2>Overview</h2><div class="docstring">
   <div class="discussion">
-    
-<p>This class provides a number of ways to configure the library.</p>
-
+    <p>This class provides a number of ways to configure the library.</p>
 <p>Typically the configuration is set globally in a <code>test_helper.rb</code> or <code>spec_helper.rb</code> file.</p>
-
 
   </div>
 </div>
@@ -115,9 +115,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Setting multiple configuration options</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Setting multiple configuration options</p></div></h5>
       
       <pre class="example code"><code><span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
   <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_stubbing_method_unnecessarily'>stubbing_method_unnecessarily</span> <span class='op'>=</span> <span class='symbol'>:prevent</span>
@@ -159,14 +157,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Temporarily modify <span class='object_link'><a href="" title="Mocha::Configuration (class)">Configuration</a></span> options.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Temporarily modify <span class='object_link'><a href="" title="Mocha::Configuration (class)">Configuration</a></span> options.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
     <h2>
       Instance Method Summary
@@ -192,33 +189,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Display matching invocations alongside expectations on Mocha-related test failure.</p>
-</div></span>
-  
-</li>
-
-      
-        <li class="public ">
-  <span class="summary_signature">
-    
-      <a href="#strict_keyword_argument_matching=-instance_method" title="#strict_keyword_argument_matching= (instance method)">#<strong>strict_keyword_argument_matching=</strong>(value)  &#x21d2; Object </a>
-    
-
-    
-  </span>
-  
-  
-  
-  
-  
-  
-  
-
-  
-    <span class="summary_desc"><div class='inline'>
-<p>Perform strict keyword argument comparison.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Display matching invocations alongside expectations on Mocha-related test failure.</p></div></span>
   
 </li>
 
@@ -240,9 +211,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Configure whether stubbing methods on non-mock objects is allowed.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Configure whether stubbing methods on non-mock objects is allowed.</p></div></span>
   
 </li>
 
@@ -264,9 +233,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Configure whether stubbing methods unnecessarily is allowed.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Configure whether stubbing methods unnecessarily is allowed.</p></div></span>
   
 </li>
 
@@ -288,9 +255,7 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Configure whether stubbing of non-existent methods is allowed.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Configure whether stubbing of non-existent methods is allowed.</p></div></span>
   
 </li>
 
@@ -312,14 +277,13 @@
   
 
   
-    <span class="summary_desc"><div class='inline'>
-<p>Configure whether stubbing of non-public methods is allowed.</p>
-</div></span>
+    <span class="summary_desc"><div class='inline'><p>Configure whether stubbing of non-public methods is allowed.</p></div></span>
   
 </li>
 
       
     </ul>
+    
   
 
 
@@ -339,11 +303,9 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Temporarily modify <span class='object_link'><a href="" title="Mocha::Configuration (class)">Mocha::Configuration</a></span> options.</p>
-
-<p>The supplied <code>temporary_options</code> will override the current configuration for the duration of the supplied block. The configuration will be returned to its original state when the block returns.</p>
-
+    <p>Temporarily modify <span class='object_link'><a href="" title="Mocha::Configuration (class)">Mocha::Configuration</a></span> options.</p>
+<p>The supplied <code>temporary_options</code> will override the current configuration for the duration of the supplied block.
+The configuration will be returned to its original state when the block returns.</p>
 
   </div>
 </div>
@@ -353,9 +315,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Temporarily prevent stubbing of non-mock object</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Temporarily prevent stubbing of non-mock object</p></div></h5>
       
       <pre class="example code"><code><span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='op'>::</span><span class='const'><span class='object_link'><a href="" title="Mocha::Configuration (class)">Configuration</a></span></span><span class='period'>.</span><span class='id identifier rubyid_override'>override</span><span class='lparen'>(</span><span class='label'>stubbing_method_on_non_mock_object:</span> <span class='symbol'>:prevent</span><span class='rparen'>)</span> <span class='kw'>do</span>
   <span class='int'>123</span><span class='period'>.</span><span class='id identifier rubyid_stubs'>stubs</span><span class='lparen'>(</span><span class='symbol'>:to_s</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_returns'>returns</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>456</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
@@ -375,9 +335,7 @@
       
       
         &mdash;
-        <div class='inline'>
-<p>the configuration options to apply for the duration of the block.</p>
-</div>
+        <div class='inline'><p>the configuration options to apply for the duration of the block.</p></div>
       
     </li>
   
@@ -394,9 +352,7 @@
       
       
         
-        <div class='inline'>
-<p>block during which the configuration change will be in force.</p>
-</div>
+        <div class='inline'><p>block during which the configuration change will be in force.</p></div>
       
     </li>
   
@@ -408,16 +364,16 @@
       <pre class="lines">
 
 
-302
-303
-304
-305
-306
-307
-308</pre>
+249
+250
+251
+252
+253
+254
+255</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 302</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 249</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_override'>override</span><span class='lparen'>(</span><span class='id identifier rubyid_temporary_options'>temporary_options</span><span class='rparen'>)</span>
   <span class='id identifier rubyid_original_configuration'>original_configuration</span> <span class='op'>=</span> <span class='id identifier rubyid_configuration'>configuration</span>
@@ -448,9 +404,7 @@
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Display matching invocations alongside expectations on Mocha-related test failure.</p>
-
+    <p>Display matching invocations alongside expectations on Mocha-related test failure.</p>
 
   </div>
 </div>
@@ -460,9 +414,7 @@
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Enable display of matching invocations</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Enable display of matching invocations</p></div></h5>
       
       <pre class="example code"><code>Mocha.configure do |c|
   c.display_matching_invocations_on_failure = true
@@ -499,9 +451,7 @@ satisfied expectations:
       
       
         &mdash;
-        <div class='inline'>
-<p><code>true</code> to enable display of matching invocations; disabled by default.</p>
-</div>
+        <div class='inline'><p><code>true</code> to enable display of matching invocations; disabled by default.</p></div>
       
     </li>
   
@@ -514,131 +464,15 @@ satisfied expectations:
       <pre class="lines">
 
 
+222
 223
-224
-225</pre>
+224</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 223</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 222</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_display_matching_invocations_on_failure='>display_matching_invocations_on_failure=</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='ivar'>@options</span><span class='lbracket'>[</span><span class='symbol'>:display_matching_invocations_on_failure</span><span class='rbracket'>]</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span>
-<span class='kw'>end</span></pre>
-    </td>
-  </tr>
-</table>
-</div>
-    
-      <div class="method_details ">
-  <h3 class="signature " id="strict_keyword_argument_matching=-instance_method">
-  
-    #<strong>strict_keyword_argument_matching=</strong>(value)  &#x21d2; <tt><span class='object_link'>Object</span></tt> 
-  
-
-  
-
-  
-</h3><div class="docstring">
-  <div class="discussion">
-    
-<p>Perform strict keyword argument comparison. Only supported in Ruby &gt;= v2.7.</p>
-
-<p>When this option is set to <code>false</code> a positional <code>Hash</code> and a set of keyword arguments are treated the same during comparison, which can lead to misleading passing tests in Ruby &gt;= v3.0 (see examples below). However, a deprecation warning will be displayed if a positional <code>Hash</code> matches a set of keyword arguments or vice versa.</p>
-
-<p>For more details on keyword arguments in Ruby v3, refer to <a href="https://www.ruby-lang.org/en/news/2019/12/12/separation-of-positional-and-keyword-arguments-in-ruby-3-0" target="_parent" title="this article">this article</a>.</p>
-
-<p>Note that <code>Hash</code>-related matchers such as <span class='object_link'><a href="ParameterMatchers/Methods.html#has_value-instance_method" title="Mocha::ParameterMatchers::Methods#has_value (method)">ParameterMatchers::Methods#has_value</a></span> or <span class='object_link'><a href="ParameterMatchers/Methods.html#has_key-instance_method" title="Mocha::ParameterMatchers::Methods#has_key (method)">ParameterMatchers::Methods#has_key</a></span> will still treat a positional <code>Hash</code> and a set of keyword arguments the same, so misleading passing tests are still possible when they are used.</p>
-
-<p>This configuration option is <code>false</code> by default in Ruby v2.7 to enable gradual adoption, but <code>true</code> by default in Ruby &gt;= v3.0.</p>
-
-
-  </div>
-</div>
-<div class="tags">
-  
-  <div class="examples">
-    <h4 class="tag_title">Examples:</h4>
-    
-      
-        <h5 class="example_title"><div class='inline'>
-<p>Loose keyword argument matching (default in Ruby v2.7)</p>
-</div></h5>
-      
-      <pre class="example code"><code>
-<span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
-  <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_strict_keyword_argument_matching'>strict_keyword_argument_matching</span> <span class='op'>=</span> <span class='kw'>false</span>
-<span class='kw'>end</span>
-
-<span class='kw'>class</span> <span class='const'>Example</span>
-  <span class='kw'>def</span> <span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='id identifier rubyid_a'>a</span><span class='comma'>,</span> <span class='label'>bar:</span><span class='rparen'>)</span><span class='semicolon'>;</span> <span class='kw'>end</span>
-<span class='kw'>end</span>
-
-<span class='id identifier rubyid_example'>example</span> <span class='op'>=</span> <span class='const'>Example</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
-<span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:foo</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
-<span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='lbrace'>{</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span> <span class='rbrace'>}</span><span class='rparen'>)</span>
-<span class='comment'># This passes the test, but would result in an ArgumentError in practice</span></code></pre>
-    
-      
-        <h5 class="example_title"><div class='inline'>
-<p>Strict keyword argument matching (default in Ruby &gt;= v3.0)</p>
-</div></h5>
-      
-      <pre class="example code"><code>
-<span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
-  <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_strict_keyword_argument_matching'>strict_keyword_argument_matching</span> <span class='op'>=</span> <span class='kw'>true</span>
-<span class='kw'>end</span>
-
-<span class='kw'>class</span> <span class='const'>Example</span>
-  <span class='kw'>def</span> <span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='id identifier rubyid_a'>a</span><span class='comma'>,</span> <span class='label'>bar:</span><span class='rparen'>)</span><span class='semicolon'>;</span> <span class='kw'>end</span>
-<span class='kw'>end</span>
-
-<span class='id identifier rubyid_example'>example</span> <span class='op'>=</span> <span class='const'>Example</span><span class='period'>.</span><span class='id identifier rubyid_new'>new</span>
-<span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_expects'>expects</span><span class='lparen'>(</span><span class='symbol'>:foo</span><span class='rparen'>)</span><span class='period'>.</span><span class='id identifier rubyid_with'>with</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span><span class='rparen'>)</span>
-<span class='id identifier rubyid_example'>example</span><span class='period'>.</span><span class='id identifier rubyid_foo'>foo</span><span class='lparen'>(</span><span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>a</span><span class='tstring_end'>&#39;</span></span><span class='comma'>,</span> <span class='lbrace'>{</span> <span class='label'>bar:</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>b</span><span class='tstring_end'>&#39;</span></span> <span class='rbrace'>}</span><span class='rparen'>)</span>
-<span class='comment'># This now fails as expected</span></code></pre>
-    
-  </div>
-<p class="tag_title">Parameters:</p>
-<ul class="param">
-  
-    <li>
-      
-        <span class='name'>value</span>
-      
-      
-        <span class='type'>(<tt>Boolean</tt>)</span>
-      
-      
-      
-        &mdash;
-        <div class='inline'>
-<p><code>true</code> to enable strict keyword argument matching.</p>
-</div>
-      
-    </li>
-  
-</ul>
-
-
-</div><table class="source_code">
-  <tr>
-    <td>
-      <pre class="lines">
-
-
-273
-274
-275
-276
-277</pre>
-    </td>
-    <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 273</span>
-
-<span class='kw'>def</span> <span class='id identifier rubyid_strict_keyword_argument_matching='>strict_keyword_argument_matching=</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
-  <span class='id identifier rubyid_raise'>raise</span> <span class='tstring'><span class='tstring_beg'>&#39;</span><span class='tstring_content'>Strict keyword argument matching requires Ruby 2.7 and above.</span><span class='tstring_end'>&#39;</span></span> <span class='kw'>unless</span> <span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='op'>::</span><span class='const'>RUBY_V27_PLUS</span>
-
-  <span class='ivar'>@options</span><span class='lbracket'>[</span><span class='symbol'>:strict_keyword_argument_matching</span><span class='rbracket'>]</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span>
 <span class='kw'>end</span></pre>
     </td>
   </tr>
@@ -656,13 +490,11 @@ satisfied expectations:
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Configure whether stubbing methods on non-mock objects is allowed.</p>
-
-<p>If you like the idea of <a href="http://www.jmock.org/oopsla2004.pdf" target="_parent" title="mocking roles not objects">mocking roles not objects</a> and <a href="http://www.mockobjects.com/2007/04/test-smell-mocking-concrete-classes.html" target="_parent" title="you don’t like stubbing concrete classes">you don’t like stubbing concrete classes</a>, this is the setting for you. However, while this restriction makes a lot of sense in Java with its <a href="http://java.sun.com/docs/books/tutorial/java/concepts/interface.html" target="_parent" title="explicit interfaces">explicit interfaces</a>, it may be moot in Ruby where roles are probably best represented as Modules.</p>
-
-<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default. When <code>value</code> is <code>:warn</code>, display a warning. When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
-
+    <p>Configure whether stubbing methods on non-mock objects is allowed.</p>
+<p>If you like the idea of <a href="http://www.jmock.org/oopsla2004.pdf" target="_parent" title="mocking roles not objects">mocking roles not objects</a> and <a href="http://www.mockobjects.com/2007/04/test-smell-mocking-concrete-classes.html" target="_parent" title="you don&#39;t like stubbing concrete classes">you don't like stubbing concrete classes</a>, this is the setting for you. However, while this restriction makes a lot of sense in Java with its <a href="http://java.sun.com/docs/books/tutorial/java/concepts/interface.html" target="_parent" title="explicit interfaces">explicit interfaces</a>, it may be moot in Ruby where roles are probably best represented as Modules.</p>
+<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default.
+When <code>value</code> is <code>:warn</code>, display a warning.
+When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
 
   </div>
 </div>
@@ -672,9 +504,7 @@ satisfied expectations:
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Preventing stubbing of a method on a non-mock object</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Preventing stubbing of a method on a non-mock object</p></div></h5>
       
       <pre class="example code"><code><span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
   <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_stubbing_method_on_non_mock_object'>stubbing_method_on_non_mock_object</span> <span class='op'>=</span> <span class='symbol'>:prevent</span>
@@ -703,9 +533,7 @@ satisfied expectations:
       
       
         &mdash;
-        <div class='inline'>
-<p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p>
-</div>
+        <div class='inline'><p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p></div>
       
     </li>
   
@@ -718,12 +546,12 @@ satisfied expectations:
       <pre class="lines">
 
 
+121
 122
-123
-124</pre>
+123</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 122</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 121</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_stubbing_method_on_non_mock_object='>stubbing_method_on_non_mock_object=</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='ivar'>@options</span><span class='lbracket'>[</span><span class='symbol'>:stubbing_method_on_non_mock_object</span><span class='rbracket'>]</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span>
@@ -744,13 +572,11 @@ satisfied expectations:
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Configure whether stubbing methods unnecessarily is allowed.</p>
-
+    <p>Configure whether stubbing methods unnecessarily is allowed.</p>
 <p>This is useful for identifying unused stubs. Unused stubs are often accidentally introduced when code is <a href="http://martinfowler.com/bliki/DefinitionOfRefactoring.html" target="_parent" title="refactored">refactored</a>.</p>
-
-<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default. When <code>value</code> is <code>:warn</code>, display a warning. When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
-
+<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default.
+When <code>value</code> is <code>:warn</code>, display a warning.
+When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
 
   </div>
 </div>
@@ -760,9 +586,7 @@ satisfied expectations:
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Preventing unnecessary stubbing of a method</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Preventing unnecessary stubbing of a method</p></div></h5>
       
       <pre class="example code"><code><span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
   <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_stubbing_method_unnecessarily'>stubbing_method_unnecessarily</span> <span class='op'>=</span> <span class='symbol'>:prevent</span>
@@ -787,9 +611,7 @@ satisfied expectations:
       
       
         &mdash;
-        <div class='inline'>
-<p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p>
-</div>
+        <div class='inline'><p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p></div>
       
     </li>
   
@@ -802,12 +624,12 @@ satisfied expectations:
       <pre class="lines">
 
 
+88
 89
-90
-91</pre>
+90</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 89</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 88</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_stubbing_method_unnecessarily='>stubbing_method_unnecessarily=</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='ivar'>@options</span><span class='lbracket'>[</span><span class='symbol'>:stubbing_method_unnecessarily</span><span class='rbracket'>]</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span>
@@ -828,13 +650,11 @@ satisfied expectations:
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Configure whether stubbing of non-existent methods is allowed.</p>
-
-<p>This is useful if you want to ensure that methods you’re mocking really exist. A common criticism of unit tests with mock objects is that such a test may (incorrectly) pass when an equivalent non-mocking test would (correctly) fail. While you should always have some integration tests, particularly for critical business functionality, this Mocha configuration setting should catch scenarios when mocked methods and real methods have become misaligned.</p>
-
-<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default. When <code>value</code> is <code>:warn</code>, display a warning. When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
-
+    <p>Configure whether stubbing of non-existent methods is allowed.</p>
+<p>This is useful if you want to ensure that methods you're mocking really exist. A common criticism of unit tests with mock objects is that such a test may (incorrectly) pass when an equivalent non-mocking test would (correctly) fail. While you should always have some integration tests, particularly for critical business functionality, this Mocha configuration setting should catch scenarios when mocked methods and real methods have become misaligned.</p>
+<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default.
+When <code>value</code> is <code>:warn</code>, display a warning.
+When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
 
   </div>
 </div>
@@ -844,9 +664,7 @@ satisfied expectations:
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Preventing stubbing of a non-existent method</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Preventing stubbing of a non-existent method</p></div></h5>
       
       <pre class="example code"><code>
 <span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
@@ -875,9 +693,7 @@ satisfied expectations:
       
       
         &mdash;
-        <div class='inline'>
-<p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p>
-</div>
+        <div class='inline'><p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p></div>
       
     </li>
   
@@ -890,12 +706,12 @@ satisfied expectations:
       <pre class="lines">
 
 
+154
 155
-156
-157</pre>
+156</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 155</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 154</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_stubbing_non_existent_method='>stubbing_non_existent_method=</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='ivar'>@options</span><span class='lbracket'>[</span><span class='symbol'>:stubbing_non_existent_method</span><span class='rbracket'>]</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span>
@@ -916,13 +732,11 @@ satisfied expectations:
   
 </h3><div class="docstring">
   <div class="discussion">
-    
-<p>Configure whether stubbing of non-public methods is allowed.</p>
-
-<p>Many people think that it’s good practice only to mock public methods. This is one way to prevent your tests being too tightly coupled to the internal implementation of a class. Such tests tend to be very brittle and not much use when refactoring.</p>
-
-<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default. When <code>value</code> is <code>:warn</code>, display a warning. When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
-
+    <p>Configure whether stubbing of non-public methods is allowed.</p>
+<p>Many people think that it's good practice only to mock public methods. This is one way to prevent your tests being too tightly coupled to the internal implementation of a class. Such tests tend to be very brittle and not much use when refactoring.</p>
+<p>When <code>value</code> is <code>:allow</code>, do nothing. This is the default.
+When <code>value</code> is <code>:warn</code>, display a warning.
+When <code>value</code> is <code>:prevent</code>, raise a <span class='object_link'><a href="StubbingError.html" title="Mocha::StubbingError (class)">StubbingError</a></span>.</p>
 
   </div>
 </div>
@@ -932,9 +746,7 @@ satisfied expectations:
     <h4 class="tag_title">Examples:</h4>
     
       
-        <h5 class="example_title"><div class='inline'>
-<p>Preventing stubbing of a non-public method</p>
-</div></h5>
+        <h5 class="example_title"><div class='inline'><p>Preventing stubbing of a non-public method</p></div></h5>
       
       <pre class="example code"><code><span class='const'><span class='object_link'><a href="../Mocha.html" title="Mocha (module)">Mocha</a></span></span><span class='period'>.</span><span class='id identifier rubyid_configure'><span class='object_link'><a href="../Mocha.html#configure-class_method" title="Mocha.configure (method)">configure</a></span></span> <span class='kw'>do</span> <span class='op'>|</span><span class='id identifier rubyid_c'>c</span><span class='op'>|</span>
   <span class='id identifier rubyid_c'>c</span><span class='period'>.</span><span class='id identifier rubyid_stubbing_non_public_method'>stubbing_non_public_method</span> <span class='op'>=</span> <span class='symbol'>:prevent</span>
@@ -964,9 +776,7 @@ satisfied expectations:
       
       
         &mdash;
-        <div class='inline'>
-<p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p>
-</div>
+        <div class='inline'><p>one of <code>:allow</code>, <code>:warn</code>, <code>:prevent</code>.</p></div>
       
     </li>
   
@@ -979,12 +789,12 @@ satisfied expectations:
       <pre class="lines">
 
 
+188
 189
-190
-191</pre>
+190</pre>
     </td>
     <td>
-      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 189</span>
+      <pre class="code"><span class="info file"># File 'lib/mocha/configuration.rb', line 188</span>
 
 <span class='kw'>def</span> <span class='id identifier rubyid_stubbing_non_public_method='>stubbing_non_public_method=</span><span class='lparen'>(</span><span class='id identifier rubyid_value'>value</span><span class='rparen'>)</span>
   <span class='ivar'>@options</span><span class='lbracket'>[</span><span class='symbol'>:stubbing_non_public_method</span><span class='rbracket'>]</span> <span class='op'>=</span> <span class='id identifier rubyid_value'>value</span>
@@ -999,9 +809,9 @@ satisfied expectations:
 </div>
 
       <div id="footer">
-  Generated on Sat Mar 14 18:00:25 2026 by
+  Generated on Thu Dec 24 16:56:11 2026 by
   <a href="https://yardoc.org" title="Yay! A Ruby Documentation Tool" target="_parent">yard</a>
-  0.9.38 (ruby-4.0.1).
+  0.9.47 (ruby-4.0.10).
 </div>
 
     </div>
