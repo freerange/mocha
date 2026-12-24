@@ -1,5 +1,26 @@
 # Release Notes
 
+## 4.0.0
+
+### External changes
+
+* Add AI policy (#814)
+* Drop support for Ruby v2.2 (#818)
+* Drop support for Ruby v2.x (#819)
+* Remove deprecated loose keyword argument matching (#820)
+* Remove dependency on `ruby2_keywords` gem (#821, #812) - thanks to @yuri-zubov
+
+### Internal changes
+
+* Avoid some unnecessary calls to `Kernel#caller` (8d5c763, #802, #801, #574) - thanks to @hmcguire-shopify
+* Pass array of `Thread::Backtrace::Location` vs array of `String` to `ObjectMethods#expects` & `ObjectMethods#stubs` (8aa7708)
+* Fix `Style/FetchEnvVar` cop config (7826b6b4, #803)
+* Fix `Style/DirectiveScope` violations (99da677, #805)
+* Fix `MockTest` in recent JRuby versions (0b02278, #811, #808)
+* Remove internal `#_method` as an alias of `#method` (dcfa4d1, #810) - thanks to @Earlopain
+* Update rubocop configuration (#817)
+* Remove memoization of mock in partial mocks to avoid `Ractor::IsolationError` in Ruby v4.1 (#816, #815, #809) - thanks to @thomasklemm for reporting
+
 ## 3.1.0
 
 ### External changes
