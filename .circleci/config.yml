@@ -90,6 +90,7 @@ workflows:
                 - ruby:3.3
                 - ruby:3.4
                 - ruby:4.0
+                - ruby:4.1
                 - ruby:latest
                 - jruby:latest
               gemfile:
